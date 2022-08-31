@@ -25,7 +25,11 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * Adding a new user
    * Add them to the <Location Name/Host Name>\Administrators group under "Enter the object names..."
 
-7. Navigate to Control Panel > Network and Internet > Network and Sharing Center > Change Adapter Settings, open properties on specific adapter, select IPv4 and configure
+7. Navigate to Control Panel > Network and Internet > Network and Sharing Center > Change Adapter Settings, open properties on specific adapter, select IPv4 and configure:
+   * IP Address: `10.0.5.110`
+   * Subnet Mask: `255.255.255.0`
+   * Default Gateway: `10.0.5.2`
+   * Preferred DNS Server: `10.0.5.2`
 
 8. Enter fw01 LAN address (10.0.5.2) into browser search bar and log into PfSense
 
@@ -33,7 +37,7 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * General
       * Hostname: fw1-dillon
       * Domain: dillon.local
-      * Primary DNS: 8.8.8.8
+      * Primary DNS: `8.8.8.8`
    * Configure WAN
       * RFC1918: Uncheck "Block private networks from entering via WAN" so traffic can come across the WAN
    * Set Password
