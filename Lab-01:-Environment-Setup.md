@@ -4,17 +4,15 @@ This lab was, as the name suggests, about setting up the firewall and the window
 ## Process
 1. Add network adapter to fw01 and set it to LAN so there are two ports (one to WAN, one to LAN)
 
-2. Power on firewall until this menu is displayed:
+2. Power on fw01 until this menu is displayed:
 ![image](https://user-images.githubusercontent.com/70776550/187573228-41bf4a81-60d0-4100-a884-92b2886924c1.png)
 
 3. Assign interfaces:
-* WAN as em0 
-* LAN as em1 
+   * WAN as em0 
+   * LAN as em1 
 
 4. Set interface IP addresses:
    * WAN with the gateway as 10.0.17.2/24 and address 10.0.17.110/24
    * LAN with no gateway and the address 10.0.5.2/24
-    * Ignore or enter no to all other options (aside from subnet mask)
-
-
-
+   * Ignore or enter no to all other options (aside from subnet mask)
+5. 
