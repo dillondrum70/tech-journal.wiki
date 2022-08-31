@@ -12,8 +12,9 @@ This lab was, as the name suggests, about setting up the firewall and the window
 * LAN as em1 
 
 4. Set interface IP addresses:
-* WAN with the gateway as 10.0.17.2/24 and address 10.0.17.110/24
-* LAN with no gateway and the address 10.0.5.2/24
-* Ignore or enter no to all other options (aside from subnet mask)
+  * WAN with the gateway as 10.0.17.2/24 and address 10.0.17.110/24
+  * LAN with no gateway and the address 10.0.5.2/24
+  * Ignore or enter no to all other options (aside from subnet mask)
+
 
 
