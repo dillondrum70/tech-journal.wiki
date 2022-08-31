@@ -38,13 +38,13 @@ This lab was, as the name suggests, about setting up the firewall and the window
       * RFC1918: Uncheck "Block private networks from entering via WAN" so traffic can come across the WAN
    * Set Password
 
-10. In the firewall console, select Shell with 8 and ping champlain.edu with the -c <#> parameter to specify number of pings.  This checks the connection.
+10. In the firewall console, select Shell with 8 and `ping -c 1 champlain.edu` with the -c <#> parameter to specify number of pings.  This checks the connection.
 
 11. In the Windows machine, open Powershell and enter:
-   * whoami - check current user profile name
-   * hostname - check the hostname
-   * ping google.com - use -n <#> parameter to specify number of pings, checks connection from machine: `ping -n 1 google.com`
-   * ipconfig /all - make sure addresses match expected values
+   * 'whoami' - check current user profile name
+   * 'hostname' - check the hostname
+   * 'ping -n 1 google.com' - use -n <#> parameter to specify number of pings, checks connection from machine
+   * 'ipconfig /all' - make sure addresses match expected values
 
-12. (Not required for setup) Run Traceroute with the /h <#> parameter to specify maximum hops.
+12. (Not required for setup) Run `tracert /h 1 champlain.edu` with the /h <#> parameter to specify maximum hops.
 
