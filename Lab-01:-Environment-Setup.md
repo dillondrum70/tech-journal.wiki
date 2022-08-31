@@ -15,4 +15,12 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * WAN with the gateway as 10.0.17.2/24 and address 10.0.17.110/24
    * LAN with no gateway and the address 10.0.5.2/24
    * Ignore or enter no to all other options (aside from subnet mask)
-5. 
+
+5. Set hostname of computer to wks01-dillon:
+   * File Explorer > This PC > Properties > Change Settings > Change (next to "To rename...")
+   * Enter new name
+
+6. Add local admin account:
+   * Run lusermgr.msc
+   * Adding a new user
+   * Add them to the <Location Name/Host Name>\Administrators group under "Enter the object names..."
