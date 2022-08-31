@@ -8,4 +8,4 @@ This lab was, as the name suggests, about setting up the firewall and the window
 ![image](https://user-images.githubusercontent.com/70776550/187573228-41bf4a81-60d0-4100-a884-92b2886924c1.png)
 
 3. Assign interfaces:
-** WAN as em0 with the gateway 10.0.17.2/24 and address 10.0.17.110/24
+* WAN as em0 with the gateway 10.0.17.2/24 and address 10.0.17.110/24
