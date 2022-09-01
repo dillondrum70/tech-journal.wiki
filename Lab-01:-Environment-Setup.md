@@ -56,6 +56,22 @@ This lab was, as the name suggests, about setting up the firewall and the window
 12. (Not required for setup) Run `tracert /h 1 champlain.edu` with the `/h <#>` parameter to specify maximum hops.
 ![image](https://user-images.githubusercontent.com/70776550/187827171-1625c4c7-a459-4085-b881-20082327188c.png)
 
+## Summary
+
+1. Add network adapters and hook up the machines
+
+2. Configure addresses and ports on the firewall for LAN and WAN
+
+3. Set the hostname of the device
+
+4. Setup an admin account
+
+5. Configure device addresses for IPv4, Default Gateway, and DNS
+
+6. Configure firewall settings on PfSense
+
+7. Test connection, check addresses, and ensure the hostnames match expected values
+
 ## Commands
 * `tracert <address>` - Sends multiple packets to get back the address and other information of machines on the path to the target address
    * `/h <#> - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
