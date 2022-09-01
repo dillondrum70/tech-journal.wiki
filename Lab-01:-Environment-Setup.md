@@ -57,11 +57,11 @@ This lab was, as the name suggests, about setting up the firewall and the window
 ![image](https://user-images.githubusercontent.com/70776550/187827171-1625c4c7-a459-4085-b881-20082327188c.png)
 
 ## Research
-> PfSense - A software distribution meant for computers and firewalls
-> vSphere - VMware software, a virtualization platform using cloud computing
-Trace Route /h Parameter - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
-RFC1918 - An IP address assigned by an organization to an internal device.  In this case, Champlain is the organization which is why we had to allow traffic through RFC1918 since other addresses on the network will probably have RFC1918 addresses.
-lusrmgr.msc - Local User and Group Management, allows you to change properties of different users, add them to groups, and tweak the properties of those groups to apply them to all the included users.
+* PfSense - A software distribution meant for computers and firewalls
+* vSphere - VMware software, a virtualization platform using cloud computing
+* Trace Route /h Parameter - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
+* RFC1918 - An IP address assigned by an organization to an internal device.  In this case, Champlain is the organization which is why we had to allow traffic through RFC1918 since other addresses on the network will probably have RFC1918 addresses.
+* lusrmgr.msc - Local User and Group Management, allows you to change properties of different users, add them to groups, and tweak the properties of those groups to apply them to all the included users.
 
 
 ## Reflection
