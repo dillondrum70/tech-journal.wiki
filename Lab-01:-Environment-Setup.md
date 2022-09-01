@@ -43,12 +43,19 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * Set Password
 
 10. In the firewall console, select Shell with 8 and `ping -c 1 champlain.edu` with the `-c <#>` parameter to specify number of pings.  This checks the connection.
+![image](https://user-images.githubusercontent.com/70776550/187827067-a09a3dbf-bf26-47c0-8fa4-42035cf1339e.png)
+
 
 11. In the Windows machine, open Powershell and enter:
    * `whoami` - check current user profile name
    * `hostname` - check the hostname
    * `ping -n 1 google.com` - use `-n <#>` parameter to specify number of pings, checks connection from machine
    * `ipconfig /all` - make sure addresses match expected values
+![image](https://user-images.githubusercontent.com/70776550/187827135-0b18b5ff-f5bb-40ca-8155-4e30788821d0.png)
 
 12. (Not required for setup) Run `tracert /h 1 champlain.edu` with the `/h <#>` parameter to specify maximum hops.
+![image](https://user-images.githubusercontent.com/70776550/187827171-1625c4c7-a459-4085-b881-20082327188c.png)
+
+## Reflection
+   This week was interesting.  We reviewed a lot of the basic concepts.  A lot of the work was sort of obvious when you think of.  For example, here's my LAN address on this port and my WAN address on this port.  What should I connect the machine to?  After I stepped back and looked at the steps, I thought to myself "I should have thought to do that already."  The review was very helpful in that way.  I'm excited to learn about how you run a server and exploring what sort of things you can do with them since I've never worked on servers before.
 
