@@ -1,4 +1,4 @@
-# Sysadmin and Net Services 1
+Sysadmin and Net Services 1
 
 ## Week of 8/30/2022
 
