@@ -1,5 +1,5 @@
 ## Overview
-This lab was, as the name suggests, about setting up the firewall and the windows machine.  We used PfSense to configure the router and set up the host name, domain name, and the DNS server address.  The rest of the firewall configuration was done through vSphere and the firewall's console.  The Windows machine was set up through the control panel.
+   This lab was, as the name suggests, about setting up the firewall and the windows machine.  We used PfSense to configure the router and set up the host name, domain name, and the DNS server address.  The rest of the firewall configuration was done through vSphere and the firewall's console.  The Windows machine was set up through the control panel.
 
 ## Process
 1. Add network adapter to fw01 and set it to LAN so there are two ports (one to WAN, one to LAN)
