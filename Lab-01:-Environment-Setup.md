@@ -73,13 +73,13 @@ This lab was, as the name suggests, about setting up the firewall and the window
 7. Test connection, check addresses, and ensure the hostnames match expected values
 
 ## Commands
-* `tracert <address>` - Sends multiple packets to get back the address and other information of machines on the path to the target address
-   * `/h <#> - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
 * `whoami` - check current user profile name
 * `hostname` - check the hostname
 * `ping <address>` - checks connection from machine by sending a certain number of ICMP packets (4 on Windows) and seeing how many are recieved in response to draw conclusions on the connection
    * `-n <#>` - use `-n <#>` parameter to specify number of pings, in the firewall console, the parameter is actually `-c <#>`
 * `ipconfig /all` - make sure addresses match expected values
+* `tracert <address>` - Sends multiple packets to get back the address and other information of machines on the path to the target address
+   * `/h <#>` - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
 
 ## Research
 * **PfSense** - A software distribution meant for computers and firewalls
