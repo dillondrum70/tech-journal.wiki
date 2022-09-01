@@ -77,7 +77,7 @@ This lab was, as the name suggests, about setting up the firewall and the window
 * `hostname` - print the hostname
 * `ping <address>` - checks connection from machine by sending a certain number of ICMP packets (4 on Windows) and seeing how many are recieved in response to draw conclusions on the connection
    * `-n <#>` - use `-n <#>` parameter to specify number of pings, in the firewall console, the parameter is actually `-c <#>`
-* `ipconfig /all` - make sure addresses match expected values
+* `ipconfig /all` - shows IPv4 address, Default Gateway, Subnet Mask, and DNS Address among other information
 * `tracert <address>` - Sends multiple packets to get back the address and other information of machines on the path to the target address
    * `/h <#>` - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
 
