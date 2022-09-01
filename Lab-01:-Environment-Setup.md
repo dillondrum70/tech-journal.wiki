@@ -56,6 +56,14 @@ This lab was, as the name suggests, about setting up the firewall and the window
 12. (Not required for setup) Run `tracert /h 1 champlain.edu` with the `/h <#>` parameter to specify maximum hops.
 ![image](https://user-images.githubusercontent.com/70776550/187827171-1625c4c7-a459-4085-b881-20082327188c.png)
 
+## Research
+PfSense - A software distribution meant for computers and firewalls
+vSphere - VMware software, a virtualization platform using cloud computing
+Trace Route /h Parameter - allows you to specify maximum hops of the trace route.  Syntax: `tracert /h <#> <address>`
+RFC1918 - An IP address assigned by an organization to an internal device.  In this case, Champlain is the organization which is why we had to allow traffic through RFC1918 since other addresses on the network will probably have RFC1918 addresses.
+lusrmgr.msc - Local User and Group Management, allows you to change properties of different users, add them to groups, and tweak the properties of those groups to apply them to all the included users.
+
+
 ## Reflection
-This week was interesting.  We reviewed a lot of the basic concepts.  A lot of the work was sort of obvious when you think of.  For example, here's my LAN address on this port and my WAN address on this port.  What should I connect the machine to?  After I stepped back and looked at the steps, I thought to myself "I should have thought to do that already."  The review was very helpful in that way.  I'm excited to learn about how you run a server and exploring what sort of things you can do with them since I've never worked on servers before.
+This week was interesting.  We reviewed a lot of the basic concepts and a lot of the work was sort of obvious when you took a second to think about it.  For example, here's my LAN address on this port and my WAN address on this port.  What should I connect the machine to?  After I stepped back and looked at the steps, I thought to myself "I should have thought to do that already."  The review was very helpful in that way.  I did make a mistake at one point when I got confused and put the gateway address in the LAN port as its own address.  I caught it pretty quickly when I realized it did not show my .110 address.  I'm excited to learn about how you run a server and exploring what sort of things you can do with them since I've never worked on servers before.
 
