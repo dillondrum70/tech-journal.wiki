@@ -73,8 +73,8 @@ This lab was, as the name suggests, about setting up the firewall and the window
 7. Test connection, check addresses, and ensure the hostnames match expected values
 
 ## Commands
-* `whoami` - check current user profile name
-* `hostname` - check the hostname
+* `whoami` - print current user profile name
+* `hostname` - print the hostname
 * `ping <address>` - checks connection from machine by sending a certain number of ICMP packets (4 on Windows) and seeing how many are recieved in response to draw conclusions on the connection
    * `-n <#>` - use `-n <#>` parameter to specify number of pings, in the firewall console, the parameter is actually `-c <#>`
 * `ipconfig /all` - make sure addresses match expected values
