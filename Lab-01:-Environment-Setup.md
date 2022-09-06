@@ -1,7 +1,8 @@
 ## Overview
 This lab was, as the name suggests, about setting up the firewall and the windows machine.  We used PfSense to configure the router and set up the host name, domain name, and the DNS server address.  The rest of the firewall configuration was done through vSphere and the firewall's console.  The Windows machine was set up through the control panel.
 
-![Network](https://user-images.githubusercontent.com/70776550/188699864-72f5a085-9c52-473c-ae9e-8b3e9e075541.png)
+![Network (1)](https://user-images.githubusercontent.com/70776550/188700194-f0e5571e-1b7c-4eb0-857a-a1b2bdf5afe8.png)
+
 
 
 ## Process
