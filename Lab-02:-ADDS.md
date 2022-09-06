@@ -83,7 +83,7 @@
 
 17. Create new local user without adm and not part of Domain Admins group
 
-
+18. Change workstation's DNS to 10.0.5.5, the server, since the server holds the records now
 
 ## Summary
 brief steps here
