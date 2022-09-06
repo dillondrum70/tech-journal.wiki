@@ -33,7 +33,19 @@
 
 8. Log in as the **Domain Administrator**: DILLON\Administrator
 
-9. 
+9. DNS server should now be set to 127.0.0.1
+
+10. Go to DNS manager:
+
+![image](https://user-images.githubusercontent.com/70776550/188715734-2d87c6f8-97fc-42c1-b830-0e86923bc81c.png)
+
+11. Add New Host (A Record) under local domain in Forward Lookup Zones
+   * Set Name
+   * Set IP Address
+   * Check "Update Associated Pointer Record" to automatically create the PTR record (which is required for this to work)
+
+![image](https://user-images.githubusercontent.com/70776550/188715940-dbd080d9-baf3-4cc2-9910-5b1c6805e73d.png)
+
 
 ## Summary
 brief steps here
