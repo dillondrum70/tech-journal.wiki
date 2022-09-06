@@ -53,7 +53,7 @@
 
 14. Click next until it asks for a network ID.  Given that the subnet is /24, the network ID is 10.0.5. so leave the last space blank
 
-15. Create new pointer records for ad01-dillon(.5) and fw01-dillon (.2) then redo step 11 if necessary
+15. Go back to the A records, uncheck "Update Associated Pointer Record", apply, check the box again, then apply again to automatically create those records
 
 ![image](https://user-images.githubusercontent.com/70776550/188717185-3e3d24b5-2048-4723-94e7-d6f687864d1a.png)
 
@@ -83,7 +83,7 @@
 
 17. Create new local user without adm and not part of Domain Admins group
 
-18. Change workstation's DNS to 10.0.5.5, the server, since the server holds the records now
+18. Change workstation's DNS to the server address, since the server holds the records now
 
 ## Summary
 brief steps here
