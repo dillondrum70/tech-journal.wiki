@@ -26,6 +26,7 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * Run `lusermgr.msc`
    * Adding a new user
    * Add them to the <Location Name/Host Name>\Administrators group under "Enter the object names..."
+   * dillon.drummond-loc
 
 7. Navigate to Control Panel > Network and Internet > Network and Sharing Center > Change Adapter Settings, open properties on specific adapter, select IPv4 and configure:
    * IP Address: `10.0.5.110`
