@@ -45,6 +45,22 @@
    * Check "Update Associated Pointer Record" to automatically create the PTR record (which is required for this to work)
 
 ![image](https://user-images.githubusercontent.com/70776550/188715940-dbd080d9-baf3-4cc2-9910-5b1c6805e73d.png)
+![image](https://user-images.githubusercontent.com/70776550/188716489-5e9466c2-9305-45a9-aac6-a46db5de4dec.png)
+
+12. Error means that the PTR record was not found because the Reverse Lookup Zone does not exist
+
+13. Right click Reverse Lookup Zone > New Zone
+
+14. Click next until it asks for a network ID.  Given that the subnet is /24, the network ID is 10.0.5. so leave the last space blank
+
+15. Create new pointer records for ad01-dillon(.5) and fw01-dillon (.2) then redo step 11 if necessary
+
+![image](https://user-images.githubusercontent.com/70776550/188717185-3e3d24b5-2048-4723-94e7-d6f687864d1a.png)
+
+![image](https://user-images.githubusercontent.com/70776550/188717651-3b200a69-38ec-4822-a53e-424a47659a33.png)
+
+
+
 
 
 ## Summary
