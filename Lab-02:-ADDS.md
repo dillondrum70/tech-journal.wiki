@@ -59,7 +59,29 @@
 
 ![image](https://user-images.githubusercontent.com/70776550/188717651-3b200a69-38ec-4822-a53e-424a47659a33.png)
 
+![image](https://user-images.githubusercontent.com/70776550/188718111-af612ea3-25df-4b1a-82eb-90d736befa7e.png)
 
+16. Create a Named Domain user:
+   * Go to Server Manager > AD DS > AD01-DILLON Option (only option most likely)
+   * Right click and select Active Directory Users and Computers
+   * Add new user, use adm to indicate admin account
+   * Uncheck "User must change password at next logon"
+   * Add new user to group
+   * Add to "Domain Admins"
+
+![image](https://user-images.githubusercontent.com/70776550/188718421-6071671f-8146-4ac7-beef-ab676009c62a.png)
+
+![image](https://user-images.githubusercontent.com/70776550/188718773-4a033e78-8a16-4010-bc5e-deb59a11c729.png)
+
+![image](https://user-images.githubusercontent.com/70776550/188718938-d70eab9b-8079-4c96-955f-5f2a5b4612f7.png)
+
+![image](https://user-images.githubusercontent.com/70776550/188719189-4b803f5d-2e6c-4c32-9252-511defd48081.png)
+
+![image](https://user-images.githubusercontent.com/70776550/188719189-4b803f5d-2e6c-4c32-9252-511defd48081.png)
+
+![image](https://user-images.githubusercontent.com/70776550/188719189-4b803f5d-2e6c-4c32-9252-511defd48081.png)
+
+17. Create new local user without adm and not part of Domain Admins group
 
 
 
