@@ -1,4 +1,5 @@
 ## Overview
+In this lab, I set up a domain and the DNS records, both A and PTR.  Within the domain, I also created an admin account.  Now, I can ping devices on the network by name rather than by specific addresses.
 
 ![Network (3)](https://user-images.githubusercontent.com/70776550/188704096-93276f61-503a-46d0-9fb4-ecef77d7b543.png)
 
@@ -55,8 +56,6 @@
 
 15. Go back to the A records, uncheck "Update Associated Pointer Record", apply, check the box again, then apply again to automatically create those records
 
-![image](https://user-images.githubusercontent.com/70776550/188717185-3e3d24b5-2048-4723-94e7-d6f687864d1a.png)
-
 ![image](https://user-images.githubusercontent.com/70776550/188717651-3b200a69-38ec-4822-a53e-424a47659a33.png)
 
 ![image](https://user-images.githubusercontent.com/70776550/188718111-af612ea3-25df-4b1a-82eb-90d736befa7e.png)
@@ -84,6 +83,21 @@
 17. Create new local user without adm and not part of Domain Admins group
 
 18. Change workstation's DNS to the server address, since the server holds the records now
+
+19.  Use nslookup and ping to check if DNS records work
+   * `nslookup <address>` - returns both records
+   * `nslookup fw01-dillon.dillon.local` - returns both records as well
+   * `ping fw01-dillon.dillon.local` - should succeed
+
+20. Change computer from random workgroup to member of domain:
+   * Control Panel > System and Security > System
+   * Click system settings, change domain or work group
+   * Select domain and enter domain name (dillon) then log in
+   * If successful, a message should welcome you to the domain
+
+21. Restart the workstation
+
+22. 
 
 ## Summary
 brief steps here
