@@ -1,5 +1,5 @@
 ## Overview
-In this lab, I set up a server to handle the DNS records.  We used A and PTR records so that names can be resolved into specific addresses.  I also created a domain with an admin account.  Now, I can ping devices on the network by name rather than by specific addresses.
+In this lab, I set up a server and domain to handle the DNS records.  We used A and PTR records so that names can be resolved into specific addresses.  I also created a domain with both an admin account and an account with standard clearance.  Now, I can ping devices on the network by name rather than by specific addresses and I should be able to log into any device in my domain using the accounts I created for the domain.
 
 ![Network (3)](https://user-images.githubusercontent.com/70776550/188704096-93276f61-503a-46d0-9fb4-ecef77d7b543.png)
 
@@ -97,10 +97,33 @@ In this lab, I set up a server to handle the DNS records.  We used A and PTR rec
 
 21. Restart the workstation
 
-22. 
+22. Now you can log into the workstation with dillon.drummond@dillon, the normal security level account, or into the admin account (-adm).  You should be able to do this from any device in the domain.
 
 ## Summary
-brief steps here
+1. Ensure connections are correct
+
+2. Configure addresses
+
+3. Use Server Manager to create an AD DS role and promote it to a domain controller
+
+4. Log in as an administrator and open DNS Manager throught he Server Manager
+
+5. Create A records (and PTR records) for the firewall and server, create a reverse lookup zone if necessary
+
+6. Create a Named Domain User
+
+7. Add the workstation to the domain and log in with one of the domain users
+
+8. Use `nslookup` and `ping` in tandem with the server and firewall record names to ensure the DNS system and the domain are working
+
 ## Commands
+* `nslookup <address>` - uses an address to return DNS records that map domain names and IP addresses
+* `nslookup <name>` - uses a name to do the same thing as `nslookup <address>`
+* `ping <name>` - pinging with domain names uses the DNS to accomplish the same task as pinging with addresses
+
 ## Research
+* **Microsoft Active Directory** - Software developed by Microsoft to manage domains networks
+* **Server Manager** - Software that helps Windows users manage servers by opening the correct windows in apps like Control Panel and keeping useful tools in a central location
+
 ## Reflection
+This lab taught me a lot about domains.  Previously, I had known the basics of what a domain is, but this made it much clearer.  It also explains to me how domains work in practice and how the schools, like Champlain, handle multiple users working on multiple different computers in classrooms around campus.  Each one of us must be a domain user which allows us to log in all around campus, regardless of the computer we use.  I also learned some valuable tips like not having a global admin account.  Using one of those means that you never know which admin does what and you might never know if an unauthorized user gains access because each admin might assume that another admin was executing tasks with the account when it was actually an intruder.
