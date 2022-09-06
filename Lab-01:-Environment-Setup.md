@@ -46,8 +46,6 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * Set Password
 
 10. In the firewall console, select Shell with 8 and `ping -c 1 champlain.edu` with the `-c <#>` parameter to specify number of pings.  This checks the connection.
-![image](https://user-images.githubusercontent.com/70776550/187827067-a09a3dbf-bf26-47c0-8fa4-42035cf1339e.png)
-
 
 11. In the Windows machine, open Powershell and enter:
    * `whoami` - check current user profile name
