@@ -14,8 +14,8 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * LAN as em1 
 
 4. Set interface IP addresses:
-   * WAN with the gateway as `10.0.17.2/24` and address `10.0.17.110/24`
-   * LAN with no gateway and the address `10.0.5.2/24`
+   * WAN with the gateway and address (/24)
+   * LAN with no gateway and the address as the WAN gateway
    * Ignore or enter no to all other options (aside from subnet mask)
 
 5. Set hostname of computer to wks01-dillon:
@@ -34,7 +34,7 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * Default Gateway
    * Preferred DNS Server
 
-8. Enter fw01 LAN address (10.0.5.2) into browser search bar and log into PfSense
+8. Enter fw01 LAN address into browser search bar and log into PfSense
 
 9. Use System Wizard to update:
    * General
