@@ -54,10 +54,8 @@ This lab was, as the name suggests, about setting up the firewall and the window
    * `hostname` - check the hostname
    * `ping -n 1 google.com` - use `-n <#>` parameter to specify number of pings, checks connection from machine
    * `ipconfig /all` - make sure addresses match expected values
-![image](https://user-images.githubusercontent.com/70776550/187827135-0b18b5ff-f5bb-40ca-8155-4e30788821d0.png)
 
 12. (Not required for setup) Run `tracert /h 1 champlain.edu` with the `/h <#>` parameter to specify maximum hops.
-![image](https://user-images.githubusercontent.com/70776550/187827171-1625c4c7-a459-4085-b881-20082327188c.png)
 
 ## Summary
 
