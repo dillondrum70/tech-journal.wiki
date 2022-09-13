@@ -63,6 +63,9 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
    * `sudo -i` - elevates user to root until they enter `exit`
 * `groups` - lists groups that user is part of
 * `whoami` - prints hostname
+* `cat .bash_history` - lists bash command history if file exists in current directory
+* `history | head -n 10` - lists first 10 commands at the head of the history
+* `history -c` - clears history
 
 
 ### Windows
