@@ -36,6 +36,7 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 
 ## Commands
 
+### Linux
 * `cd <file/directory path>` - navigate to that file or directory
    * `cd ..` - navigate to parent directory
    * `cd ~` - shortcut to navigate to home directory
@@ -49,6 +50,13 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
    * `:q` - while in command mode, exit without saving
    * `:w` - save
    * `:wq` - save and quit
+* `ping <address/name>` - pings address until you ctrl^c
+   * `ping -c<#> <address/name>` - pings address # times
+* `adduser <username>` - adds user with username
+* `passwrd <username>` - opens a menu to change the user's password
+* `usermod -aG wheel <username> - adds user to the wheel (local admin) group, can also be written as `-a -G`
+
+### Windows
 
 ## Research
 ## Reflection
