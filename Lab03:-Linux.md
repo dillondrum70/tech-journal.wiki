@@ -5,6 +5,17 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 ![Network (4)](https://user-images.githubusercontent.com/70776550/189976896-7632bf53-bd03-4045-bf5c-aecbcd86365c.png)
 
 ## Process
+
+1. Connect the machine to LAN
+
+2. Open the config file in vim with `vim /etc/sysconfig/network-scripts/ifcfg-ens192`.  You start in command mode.  To switch modes, use the insert key to choose replace or insert mode.
+
+3. Set the necessary settings.  When finished, press escape to enter command mode and enter `:wq` to save and exit.  `:w` saves and `:q` exits without saving.
+
+![image](https://user-images.githubusercontent.com/70776550/189993007-2bba33f3-83e1-45d5-9222-87e40b1054d2.png)
+
+4. 
+
 ## Summary
 ## Commands
 ## Research
