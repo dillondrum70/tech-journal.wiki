@@ -6,7 +6,7 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 
 ## Process
 
-1. Connect the machine to LAN
+1. Connect the machine to LAN and log in as the root.
 
 2. Open the config file in vim with `vim /etc/sysconfig/network-scripts/ifcfg-ens192`.  You start in command mode.  To switch modes, use the insert key to choose replace or insert mode.
 
@@ -14,10 +14,42 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 
 ![image](https://user-images.githubusercontent.com/70776550/189993007-2bba33f3-83e1-45d5-9222-87e40b1054d2.png)
 
-4. 
+4. Use `adduser <username>` to add a named user.  `passwrd <username>` allows you to change that user's password.  `usermod -aG wheel <username.` adds the user to the wheel (local admin) group.
+
+5. Test connection by pinging inside and outside the network:  `ping -c1 <address or name>`.  `-c<#>` controls how many pings are sent.
+
+6. Set up A and PTR records on the DNS server then test with `ping -n 1 dhcp01-dillon`.
+
+7. Remote access from ad01-dillon with the command `ssh dillon.drummond-adm@dhcp01-dillon`.  Enter credentials to gain access.
 
 ## Summary
+
+1. Connect the machine and log in as root.
+
+2. Configure addresses.
+
+3. Add a named user, set their password, and add them to the wheel group.
+
+4. Test connection.
+
+5. Add new DNS records and test them.
+
 ## Commands
+
+* `cd <file/directory path>` - navigate to that file or directory
+   * `cd ..` - navigate to parent directory
+   * `cd ~` - shortcut to navigate to home directory
+* `pwd` - show path to current directory
+* `ls` - list directories and files in this directory
+   * `ls -l` - long listing of files and directories
+   * `ls -la ~` - lists hidden files
+* `vim <file path>` - open file in vim, a text editor
+   * `Insert` - switch from command mode to insert or replace mode
+   * `Escape` - switch to command mode
+   * `:q` - while in command mode, exit without saving
+   * `:w` - save
+   * `:wq` - save and quit
+
 ## Research
 ## Reflection
 
