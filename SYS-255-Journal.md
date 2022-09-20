@@ -17,3 +17,5 @@ SYS 255: Sysadmin and Net Services 1
 [[Lab 04: DHCP]]
 
 [[Linux File Permissions]]
+
+[[Securing SSH]]
