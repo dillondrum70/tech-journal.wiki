@@ -78,6 +78,8 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 * `rmdir <directory>` - removes empty directories
 * `rm <directory>` - removes directory and its contents
 
+In my computational math class, we're learning about regular expressions.  We learned about how GREP stands for Global Regular Expression Print because it uses regular expressions
+
 ## Reflection
 
 I have used Kali Linux in the past and touched on CentOS briefly as well, but never went very in-depth with it in a class like this.  I have not had to make a named user before and while I think I may have connected to a machine with ssh, it has been a long time and I do not think I had to do this much in it.  I liked the parts where we had to figure out some of the simple commands on our own because it gave me a chance to practice finding answers to my questions instead of being spoon-fed from a tutorial.  This was a very informative introduction to the fundamentals of Linux.
