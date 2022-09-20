@@ -1,10 +1,6 @@
 ## Overview
 
-
-
-## Processes
-
-
+I created the users Alice, Bob, and Fred.  I created groups and directories for marketing and management.  I changed the directory groups to match the group they were named after.  I created newproducts.txt in /marketing and changed the user to Fred, the group the marketing, and changed the permissions so only Fred can modify the file and the marketing team can only read it.  I created bobreview.txt in /management, changed the user to Alice, changed the group to management, and changed the permissions so both could read and modify.  For /management, /marketing, and their contents, other users can not read, write, or execute.
 
 ## Commands
 
@@ -46,3 +42,5 @@ Group:  4 -> 100 -> r--
 Other:  0 -> 000 -> ---
 
 ## Reflection
+
+All of this sort of clicked for me.  It's really simple when you think about it, even the way you set permissions in chmod with a three digit number.  I kind of enjoyed it because I feel like I'm finally understanding how Linux works and I understand why it's so useful.  The commands behind creating users and groups and changing owners and groups in directories is not complicated either.  It seems very useful and simple to be able to determine permissions by owner, group, and other users.
