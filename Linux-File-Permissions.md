@@ -29,4 +29,17 @@
    * `*` - if `<directory>` is replaced with or contains `*` at the end, then permissions for every file in that directory will be changed
 * `cat <file path>` - print contents of file
 
+### chmod Extra Info
+Permissions can be modeled with a 3 digit number with each digit being between 0 and 7.  Each number represents the read/write/execute permissions for the owner, group, and others (in that order) with the following system:
+
+* Read = 4     ->   100   ->   r--
+* Write = 2    ->   010   ->   -w-
+* Execute = 1  ->   001   ->   --x
+
+`chmod u+rwx,g+r,0-rwx filename.txt` == `chmod 740 filename.txt
+
+User:   7 -> 111 -> rwx
+Group:  4 -> 100 -> r--
+Other:  0 -> 000 -> ---
+
 ## Reflection
