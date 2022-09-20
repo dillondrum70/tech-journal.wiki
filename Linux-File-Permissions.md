@@ -39,7 +39,9 @@ Permissions can be modeled with a 3 digit number with each digit being between 0
 `chmod u+rwx,g+r,0-rwx filename.txt` == `chmod 740 filename.txt
 
 User:   7 -> 111 -> rwx
+
 Group:  4 -> 100 -> r--
+
 Other:  0 -> 000 -> ---
 
 ## Reflection
