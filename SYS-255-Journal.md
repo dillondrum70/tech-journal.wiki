@@ -11,3 +11,7 @@ SYS 255: Sysadmin and Net Services 1
 ## Week of 9/13/2022
 
 [[Lab 03: Linux]]
+
+## Week of 9/20/2022
+
+[[Lab 04: DHCP]]
