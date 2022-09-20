@@ -56,6 +56,7 @@ I set the DHCP server up on the DHCP01 Linux machine that I configured in the la
    * `sudo cat /var/log/messages | grep wks01-dillon` - searches log messages for wks01-dillon, when done on the dhcp server, it displays dhcp packet 
       information from the workstation
 * `exit` - exits the current account, i.e. if the user sudos into the root, exit will de-elevate them to their last account
+* `man <command name>` - displays the manual page on that command
 
 ### Windows
 
@@ -65,4 +66,9 @@ I set the DHCP server up on the DHCP01 Linux machine that I configured in the la
    (Lease Expires)
 
 ## Research
+
+
+
 ## Reflection
+
+I have worked with DHCP before on the basic level, but it seems a little more involved when you actually put it into practice.  Especially since I am new to Linux, it was somewhat difficult to adjust.  Linux seems very interesting and useful though because of the amount of information it gives you.  Additionally, if there is something you do not understand, you can use the man command to find more about it.  The hardest time I had was trying to figure out how to install PuTTY on the ad01-dillon server because internet explorer is the only browser on there by default and you can't explicitly search for it.  You have to do Win + R and run `iexplore.exe` to run it, then you can pin it to the taskbar and add it to start.
