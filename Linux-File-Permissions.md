@@ -13,7 +13,7 @@
 * `su - <name>` - become user with <name>
 * `echo <text>` - print text
    * `echo <text> > <file path>` - overwrite text to file, create file if not already created, `>`
-   * `echo <text> >> <file path> - append text to file, `>>`
+   * `echo <text> >> <file path>` - append text to file, `>>`
 * `groupadd <name>` - add a group with specified name
 * `usermod -aG <group name> <username>` - add user to group
 * `mkdir <file path/directory name>` - create a directory at location
@@ -26,6 +26,7 @@
    * `g` - group, the group that is specified as part of that directory may have special privileges that others do not have
    * `o` - other, other users, anyone that is not the owner or in the group
    * `a` - all, applies changes to every party listed above
+   * `*` - if `<directory>` is replaced with or contains `*` at the end, then permissions for every file in that directory will be changed
 * `cat <file path>` - print contents of file
 
 ## Reflection
