@@ -15,6 +15,15 @@
    * `echo <text> > <file path>` - write text to file
 * `groupadd <name>` - add a group with specified name
 * `usermod -aG <group name> <username>` - add user to group
-
+* `mkdir <file path/directory name>` - create a directory at location
+* `ls <directory path>` - list directory contents, if directory path is empty, it lists contents of current directory
+   * `-d` - list directories, not contents
+   * `-l` - long listing format
+* `chgrp <group name> <directory>` - changes group of directory to specified group so group permissions will apply to that group
+* `chmod <u/g/o/a><+/-><r/w/x> <directory>` - adds or removes read, write, and execute privileges to specified parties
+   * `u` - user, the owner
+   * `g` - group, the group that is specified as part of that directory may have special privileges that others do not have
+   * `o` - other, other users, anyone that is not the owner or in the group
+   * `a` - all, applies changes to every party listed above
 
 ## Reflection
