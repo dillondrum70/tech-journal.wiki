@@ -67,7 +67,11 @@ I set the DHCP server up on the DHCP01 Linux machine that I configured in the la
 
 ## Research
 
+* Address Pools - You can configure address pools so your DHCP server will give out addresses to different groups.  The settings, such as lease times, can be configured so that administrators can easily distinguish between to two and so that unknown users will have stricter settings (such as shorter lease times) than known users.
 
+* DHCP Failover - There can be two DHCP servers, and only two, that share an address pool.  Each has half the pool and when one goes down, the other continues to renew leases out of its pool.  There are different settings you can determine for what should happen when a server fails.
+
+* Classes - Classes allow you to create a sort of group that separates clients and determines which set of rules they should use.  There are also subclasses that allow further separation of clients.  Conditionals can be used to determine which class and/or subclass a client belongs to so that rules can be applied appropriately.
 
 ## Reflection
 
