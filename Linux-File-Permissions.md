@@ -21,6 +21,7 @@
    * `-d` - list directories, not contents
    * `-l` - long listing format
 * `chgrp <group name> <directory>` - changes group of directory to specified group so group permissions will apply to that group
+* `chown <username> <directory>` - changes owner of directory to specified owner
 * `chmod <u/g/o/a><+/-><r/w/x> <directory>` - adds or removes read, write, and execute privileges to specified parties
    * `u` - user, the owner
    * `g` - group, the group that is specified as part of that directory may have special privileges that others do not have
