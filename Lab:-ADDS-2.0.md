@@ -1,5 +1,48 @@
 ## Overview
+
+In this lab, I messed with Group Policies by creating Organizational Units (OUs), adding users and devices, and adding policies to those OUs in Group Policy Management.  I created three new users in my domain, Alice, Bob, and Charlie.  Changes were made on ad01-dillon through Windows Server Manager.
+
 ## Process
+
+1. Log into ad01 and navigate to Active Directory Users and Computers
+
+2. Add a new Organizational Unit under your domain called SYS255
+   * Add Sub OUs to SYS255 called Accounts, Computers, and Groups
+
+3. Create 3 new accounts under the Accounts Sub OU called Alice, Bob, and Charlie
+   * Typically, you should let users change their passwords on their next logon, but for the lab, it is not necessary
+
+4. Move the WKS01-DILLON computer to the Computers Sub OU under SYS255
+
+5. Create a new group under SYS255/Group called custom-desktop
+   * Add Alice and Bob to the group by right-clicking the group and opening properties
+
+6. Open the Group Policy Manager at Server Manager > Tools > Group Policy Management
+   * Navigate to the SYS255 policies under Forest > Domains > dillon.local
+
+8. Create a new group policy object (GPO) called sys255-desktop under SYS255
+   * Right-click SYS255 and select the first option, "Create a GPO in this domain, and Link it here..."
+
+9. Select the new GPO
+   * Add custom-desktop group
+   * Remove Authenticated Users
+   * Add Domain Computers
+   * Under Delegation > Advanced, select Domain Computers and deny "Apply Group Policy"
+
+10. Right-click the sys255-desktop GPO and select Edit
+   * Navigate to and select the folder User Configuration > Policies > Administrative Templates > Desktop
+   * Locate "Remove Recycle Bin icon from desktop," open it, and enable
+
+11. The recycling bin will now be gone from every account and computer under SYS255
+
+12. Under the Computers OU, create a new GPO called DisableLastLogin
+   * Navigate to Computer Configuration > Windows Settings > Security Settings > Local Policies > Security Options
+   * Locate "Interactive logon: Don't display last signed-in" and enable it
+
+13. On devices in the Computers OU (wks01-dillon), users will not be able to see who was last logged onto the device.  This increases security since attackers will be less likely to figure out a specific username to attempt to log into the device.
+
+14. Check this using `gpupdate /force` and `gpresult /scope computer /r` in an administrator command prompt.  Then look for the DisableLastlogin under Applied Group Policy objects
+
 ## Summary
 ## Commands
 ## Assessment Plan
