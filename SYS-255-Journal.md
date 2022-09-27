@@ -19,3 +19,7 @@ SYS 255: Sysadmin and Net Services 1
 [[Linux File Permissions]]
 
 [[Securing SSH]]
+
+## Week of 9/27/2022
+
+[[Lab: ADDS 2.0]]
