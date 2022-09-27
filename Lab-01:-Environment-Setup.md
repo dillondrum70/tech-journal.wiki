@@ -4,6 +4,8 @@ This lab was, as the name suggests, about setting up the firewall and the window
 ![Network (2)](https://user-images.githubusercontent.com/70776550/188700355-31fdaaf1-8424-4c36-aedf-d9ff071cb009.png)
 
 ## Process
+0. IF WORKING ON VM, TAKE SNAPSHOT OF EACH MACHINE BEFORE DOING ANYTHING!!!
+
 1. Add network adapter to fw01 and set it to LAN so there are two ports (one to WAN, one to LAN)
 
 2. Power on fw01 until this menu is displayed:
