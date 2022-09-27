@@ -65,3 +65,5 @@ In this lab, I messed with Group Policies by creating Organizational Units (OUs)
 ## Reflection
 
 After trying my hand at Group Policy Management, it really is not that hard.  I'm sure that, as the number of users, devices, and groups increases, managing all those rules and permissions gets very complicated, but that base functionality is not that hard to grasp or execute.  The hardest part was stopping to read the rule, then determining what enabling or disabling it would do.  For example, to disable the last login, the wording is "Don't display last signed-in," but to achieve that, you have to enable it.  I don't think it would be too difficult to mess up a small permission and disable or enable something that you did not mean to due to the wording of the policies.
+
+For the assessment, I plan on practicing by resetting my VMs back to the snapshots before I did any work on them.  Then I'll rebuild them from the ground up just like we'll be doing in the assessment.  The Assessment Plan above is how I plan to connect everything and keep it all straight.
