@@ -38,7 +38,7 @@ This lab was, as the name suggests, about setting up the firewall and the window
 
 9. Use System Wizard to update:
    * General
-      * Hostname: `fw1-dillon`
+      * Hostname: `fw01-dillon`
       * Domain: `dillon.local`
       * Primary DNS
    * Configure WAN
