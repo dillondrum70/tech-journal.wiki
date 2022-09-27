@@ -14,7 +14,7 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 
 ![image](https://user-images.githubusercontent.com/70776550/189993007-2bba33f3-83e1-45d5-9222-87e40b1054d2.png)
 
-4. Use `adduser <username>` to add a named user.  `passwrd <username>` allows you to change that user's password.  `usermod -aG wheel <username.` adds the user to the wheel (local admin) group.
+4. Use `adduser <username>` to add a named user.  `passwrd <username>` allows you to change that user's password.  `usermod -aG wheel <username>` adds the user to the wheel (local admin) group.
 
 5. Test connection by pinging inside and outside the network:  `ping -c1 <address or name>`.  `-c<#>` controls how many pings are sent.
 
