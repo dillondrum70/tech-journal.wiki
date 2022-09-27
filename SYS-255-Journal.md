@@ -22,4 +22,4 @@ SYS 255: Sysadmin and Net Services 1
 
 ## Week of 9/27/2022
 
-[[Lab: ADDS 2.0]]
+[[Lab 05: ADDS 2.0]]
