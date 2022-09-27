@@ -44,7 +44,20 @@ In this lab, I messed with Group Policies by creating Organizational Units (OUs)
 14. Check this using `gpupdate /force` and `gpresult /scope computer /r` in an administrator command prompt.  Then look for the DisableLastlogin under Applied Group Policy objects
 
 ## Summary
+
+1. Add OUs and Sub OUs under Active Directory Users and Computers
+
+2. Move or create accounts, devices, and groups into these OUs
+
+3. Navigate to the Group Policy Editor
+
+4. Create new Group Policy Objects (GPOs) underneath the OUs and change their settings so those will be applied to the members of those OUs.
+
 ## Commands
+
+* `gpupdate /force` - updates group policy rules for device
+* `gpresult /scope computer /r` - prints the group policies for the computer
+
 ## Assessment Plan
 
 ![NetworkDiagram drawio (1)](https://user-images.githubusercontent.com/70776550/192634987-6066d550-e7c4-4ae4-942c-b5da2ff4d34d.png)
