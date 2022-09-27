@@ -63,3 +63,5 @@ In this lab, I messed with Group Policies by creating Organizational Units (OUs)
 ![NetworkDiagram drawio (1)](https://user-images.githubusercontent.com/70776550/192634987-6066d550-e7c4-4ae4-942c-b5da2ff4d34d.png)
 
 ## Reflection
+
+After trying my hand at Group Policy Management, it really is not that hard.  I'm sure that, as the number of users, devices, and groups increases, managing all those rules and permissions gets very complicated, but that base functionality is not that hard to grasp or execute.  The hardest part was stopping to read the rule, then determining what enabling or disabling it would do.  For example, to disable the last login, the wording is "Don't display last signed-in," but to achieve that, you have to enable it.  I don't think it would be too difficult to mess up a small permission and disable or enable something that you did not mean to due to the wording of the policies.
