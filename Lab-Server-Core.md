@@ -31,9 +31,36 @@ I added a file server that uses Windows Server Core to my network that manages g
    * Under File and Storage Services, add File and iSCSI Services
    * Under that, add File Server Resource Manager
 
-9. 
+9. On fs01, use the command `netsh advfirewall set rule group="Remote File Server Resource Manager Management" new enable=yes` to open the firewall for managing file services
+
+10. Go to ad02 and, under Server Manager > File and Storage Services (left sidebar) > Servers:
+   * Right Click fs01
+   * Open File Server Resource Manager
+
+11. 
 
 ## Summary
+
+1. Plug in, turn on, and configure the Windows Server Core using `SConfig.cmd`
+
+2. In ad02, add the File Services Tool and File Server Resource Manager Tools
+
+3. Add fs01 to All Servers in Server Manager
+
+4. Create your OUs, users, and groups
+
+5. Add File and iSCSI Services and File Server Resource Manager roles to fs01
+
+6. Open the firewall up to allow remote file server resource manager management on fs01
+
+7. Check that fs01 is in the File and Storage Services > Server tab
+
+8. 
+
 ## Commands
+
+* `SConfig.cmd` - Opens the Server Configuration on Windows Server Core
+* `netsh advfirewall set rule group="Remote File Server Resource Manager Management" new enable=yes` - Open the firewall for managing file services
+
 ## Research
 ## Reflection
