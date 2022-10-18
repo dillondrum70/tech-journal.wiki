@@ -4,13 +4,26 @@ I added a file server that uses Windows Server Core to my network that manages g
 ![Network (5)](https://user-images.githubusercontent.com/70776550/196509416-5ce46d21-ed79-460a-8f5a-a9aea55a7d34.png)
 
 ## Process
-1. Connect the machine to the LAN, turn it on, and set the administrator password to log in.
+1. Connect the machine to the LAN, turn it on, and set the administrator password to log in
 
 2. Enter the command `SConfig.cmd` to open the Server Configuration and follow the prompts to set the:
-* Hostname
-* Network Settings (Setting network adapter and DNS)
-* Add Local Administrator
-* Then log out, log in as the local admin, and join the device to the domain
+   * Hostname
+   * Network Settings (Setting network adapter and DNS)
+   * Add Local Administrator
+   * Then log out, log in as the local admin, and join the device to the domain
+
+3. After the server restarts, sign in as the domain admin
+
+4. Over on ad02, go to the Server Manager and:
+   * Add Roles and Features
+   * Skip to the features tab
+   * Navigate to  Remote Server Administration Tools > Role Administration Tools
+   * Check File Services Tool and under that, check File Server Resource Manager Tools
+
+5. Add fs01 to All Servers by right clicking, add server, and search by it's hostname
+
+6. Create an OU structure in Active Directory Users and Computers with a SYS-255 OU and the OUs Computers, Users, and Groups under it
+
 
 
 ## Summary
