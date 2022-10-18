@@ -24,7 +24,14 @@ I added a file server that uses Windows Server Core to my network that manages g
 
 6. Create an OU structure in Active Directory Users and Computers with a SYS-255 OU and the OUs Computers, Users, and Groups under it
 
+7. Add a Sales-User group, two users Bob and Alice, and add Alice to the Sales-User group
 
+8. Under All Servers in the Server Manager, right click fs01 and Add Roles and Features
+   * Navigate to Server Roles
+   * Under File and Storage Services, add File and iSCSI Services
+   * Under that, add File Server Resource Manager
+
+9. 
 
 ## Summary
 ## Commands
