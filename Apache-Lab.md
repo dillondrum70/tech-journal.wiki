@@ -36,17 +36,17 @@ I started a new web server, added httpd and php, then created a simple webpage w
 6. Test to ensure everything shows up
 
 ## Commands and Code
-*Linux*
+**Linux**
 * `firewall-cmd --add-service=<name> --permanent` - permanently allows a service through the firewall
 * `/etc/httpd/conf.d/welcome.conf` - path to default Apache page
 * `/var/www/html/` - path to the location where webpages should be stored
 
-*PHP*
+**PHP**
 * For Loop - Similar syntax to c++ for loop
 * Variable Declaration - Variables don't seem to be "declared" in the traditional sense
 * `$` - Preface all variables with this symbol
 * `</br>` - Endline
 * String-Variable Concatenation - As long as a variable is prefaced with $, then its value will be printed so `"Number: $x"` would print the value stored by x
 
-## Research
 ## Reflection
+I have recently gotten into web programming for my own portfolio website so getting a quick introduction to PHP was interesting for me.  Knowing how to run a web server could also be potentially useful.  I'm sure there are a lot of applications for PHP in web development.  I have never run a web server in this sense so it was new for me.  I am excited to see if we will delve more into PHP at all.
