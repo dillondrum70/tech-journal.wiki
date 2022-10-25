@@ -27,3 +27,7 @@ SYS 255: Sysadmin and Net Services 1
 ## Week of 10/18/2022
 
 [[Lab Server Core]]
+
+## Week of 10/25/2022
+
+[[Windows DHCP]]
