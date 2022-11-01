@@ -16,6 +16,7 @@
 
 ## Bash Syntax
 
+* `#!/bin/bash` - Instructs OS to use bash as the command interpreter
 * `read <variable name>` - Read in input from user
 * `<linux command>` - Runs Linux command and displays output
 * `for i in $(seq <startNum> <endNum>); do; done;` - Loops code between `do;` and `done;`
