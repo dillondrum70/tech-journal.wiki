@@ -33,3 +33,6 @@ SYS 255: Sysadmin and Net Services 1
 * [[Windows DHCP]]
 * [[Apache Lab]]
 * [[Linux Domain Join]]
+
+## Week of 11/1/2022
+
