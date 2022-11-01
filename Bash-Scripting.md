@@ -12,4 +12,13 @@
    * `-la` - Shows hidden files which are denoted with `.` at the beginning of their name
    * `<filename or directory>` - Can pass multiple, lists only those files or directories
 * `awk -F '[:]' '{ print "group:" $1, " groupid:" $3 "members:" $4 }' /etc/group | grep wheel` - Uses AWK to find just the group, group id, and members of the wheel group and print them to the terminal, $1, $3, and $4 gets the first, third, and fourth piece of information separated by colons in /etc/group
-* 
+
+
+## Bash Syntax
+
+* `read <variable name>` - Read in input from user
+* `<linux command>` - Runs Linux command and displays output
+* `for i in $(seq <startNum> <endNum>); do; done;` - Loops code between `do;` and `done;`
+* `if((<conditional>)); then; fi;` - - Runs code between `then;` and `fi;` if `<conditional>` is true
+* `$1`, `$2`, etc. - Parameters, simply including them in the program allows them to be passed with the command
+* `$*` - Indefinite number of parameters
