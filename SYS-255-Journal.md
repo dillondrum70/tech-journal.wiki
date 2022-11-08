@@ -37,3 +37,6 @@ SYS 255: Sysadmin and Net Services 1
 ## Week of 11/1/2022
 
 * [[Bash Scripting]]
+
+## Week of 11/8/2022
+* [[Powershell Scripting]]
