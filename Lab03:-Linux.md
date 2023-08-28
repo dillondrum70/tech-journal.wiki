@@ -55,7 +55,7 @@ I set up a Linux machine and learned about using Linux.  The new server is conne
 * `ping <address/name>` - pings address until you ctrl^c
    * `ping -c<#> <address/name>` - pings address # times
 * `adduser <username>` - adds user with username
-* `passwrd <username>` - opens a menu to change the user's password
+* `passwd <username>` - opens a menu to change the user's password
 * `usermod -aG wheel <username>` - adds user to the wheel (local admin) group, can also be written as `-a -G`
 * `man hier` - lists file system's hierarchy
 * `mkdir <name>` - makes directory at location with specified name
