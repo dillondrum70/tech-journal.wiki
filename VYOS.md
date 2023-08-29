@@ -45,22 +45,22 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 
 ## Commands
 
-`configure` - enter configuration mode, turns symbol after hostname from : to #
-`set system host-name <hostname>` - set hostname
-`commit` - commit changes
-`save` - save changes
-`exit` - exit config mode
-`show interfaces` - displays network interfaces
-`delete interfaces <type i.e. ethernet> <network name i.e eth0> address dhcp` - delete the dhcp address for a specific network
-`set interfaces ethernet eth0 description SEC350-WAN` - set description of eth0
-`set interfaces <network type (ethernet)> <network name (eth0)> address <ipaddress/mask>` - set network interface address and subnet mask
-`set protocols static route 0.0.0.0/0 next-hop <gateway ip>` - Sets default gateway
-`set system name-server <address>` - set dns server address
-`set nat source rule 10 description “<description text>”` - set rule 10 description
-`set nat source rule 10 outbound-interface <network adapter (eth0)>` - set outbound interface to eth0
-`set nat source rule 10 outbound-interface source address <address>` - set the source IP address for NAT source rule 10
-`set nat source rule 10 translation address masquerade` - tells NAT to mask the translated address
-`show nat source rule 10` - shows data about nat source rule 10
+* `configure` - enter configuration mode, turns symbol after hostname from : to #
+* `set system host-name <hostname>` - set hostname
+* `commit` - commit changes
+* `save` - save changes
+* `exit` - exit config mode
+* `show interfaces` - displays network interfaces
+* `delete interfaces <type i.e. ethernet> <network name i.e eth0> address dhcp` - delete the dhcp address for a specific network
+* `set interfaces ethernet eth0 description SEC350-WAN` - set description of eth0
+* `set interfaces <network type (ethernet)> <network name (eth0)> address <ipaddress/mask>` - set network interface address and subnet mask
+* `set protocols static route 0.0.0.0/0 next-hop <gateway ip>` - Sets default gateway
+* `set system name-server <address>` - set dns server address
+* `set nat source rule 10 description “<description text>”` - set rule 10 description
+* `set nat source rule 10 outbound-interface <network adapter (eth0)>` - set outbound interface to eth0
+* `set nat source rule 10 outbound-interface source address <address>` - set the source IP address for NAT source rule 10
+* `set nat source rule 10 translation address masquerade` - tells NAT to mask the translated address
+* `show nat source rule 10` - shows data about nat source rule 10
 
 ## Reflection
 
