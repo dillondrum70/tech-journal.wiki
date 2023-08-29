@@ -72,10 +72,10 @@ Start with web01-dillon
 
 ## Commands
 
-`hostnamectl set-hostname <hostname> - set hostname
-`adduser <username>` - add new user
-`passwd <username>` - set user password
-`usermod -aG wheel <username>` - add user to sudo group
+* `hostnamectl set-hostname <hostname> - set hostname
+* `adduser <username>` - add new user
+* `passwd <username>` - set user password
+* `usermod -aG wheel <username>` - add user to sudo group
 * `systemctl start NetworkManager.service`  - starts network once
 * `systemctl enable NetworkManager.service` - enables network to start when the machine boots up
 * `systemctl restart NetworkManager.service` - restart network after making changes
@@ -83,15 +83,15 @@ Start with web01-dillon
 ** `listen-address <address (172.,16.50.2)>` - set the address to listen to for forwarding traffic from web01
 ** `allow-from <address/netmask prefix (172.16.50.0/29)>` - set to network address of DMZ to allow dns forwarding from DMZ
 ** `system` - complete forwarding configuration
-`dnf install httpd` - install httpd service
-`systemctl start httpd` - start httpd service
-`systemctl enable httpd` - enable httpd service
-`firewall-cmd - -permanent - -add-port=<#>/<tcp/udp>` - add tcp port
-`firewall-cmd - -reload` - reload firewall to update rules
-`systemctl status rsyslog` - check rsyslog status
-`netstat -tupan | grep 514` - check that port 514 appears network traffic
-`logger -t test <message>` - creates a test message
-`tail -f <filepath>` - displays the last 10 (by default) lines in the given file
+* `dnf install httpd` - install httpd service
+* `systemctl start httpd` - start httpd service
+* `systemctl enable httpd` - enable httpd service
+* `firewall-cmd - -permanent - -add-port=<#>/<tcp/udp>` - add tcp port
+* `firewall-cmd - -reload` - reload firewall to update rules
+* `systemctl status rsyslog` - check rsyslog status
+* `netstat -tupan | grep 514` - check that port 514 appears network traffic
+* `logger -t test <message>` - creates a test message
+* `tail -f <filepath>` - displays the last 10 (by default) lines in the given file
 
 ## Reflection
 
