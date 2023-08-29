@@ -19,10 +19,11 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 
 7. Once a device is set up on the DMZ we can start creating NAT rules and test them with this new device.  Enter config mode on the firewall and we can start configuring the NAT rule to translate addresses between networks.
 
-8. `set nat source rule 10 description "NAT FROM DMZ to WAN"` will set rule 10 description so we know what its purpose is.
-`set nat source rule 10 outbound-interface eth0` sets the outbound interface to the WAN network so outbound traffic goes to the WAN.
-`set nat source rule 10 source address <address/netmask prefix>` configures the source address for the source of outbound traffic to the DMZ so NAT knows where the traffic is coming from.
-`set nat source rule 10 translation address masquerade` tells NAT to use masquerade as the translation address instead of an IP address thus hiding the exact IP address used within the network.  Commit and save.
+8. 
+* `set nat source rule 10 description "NAT FROM DMZ to WAN"` will set rule 10 description so we know what its purpose is.
+* `set nat source rule 10 outbound-interface eth0` sets the outbound interface to the WAN network so outbound traffic goes to the WAN.
+* `set nat source rule 10 source address <address/netmask prefix>` configures the source address for the source of outbound traffic to the DMZ so NAT knows where the traffic is coming from.
+* `set nat source rule 10 translation address masquerade` tells NAT to use masquerade as the translation address instead of an IP address thus hiding the exact IP address used within the network.  Commit and save.
 
 ## Summary
 
