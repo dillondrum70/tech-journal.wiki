@@ -64,4 +64,4 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 
 ## Reflection
 
-
+I was not prepared for the differences that came with VYOS.  It took me a second to get used to making sure I'm in config mode before making any changes.  Using commit and save wasn't too big of a change because I'm so used to using git at this point.  The commands were slightly different than what I'm used to, but most console-based applications work similarly so I wasn't too put off by the syntax.  I thought it was interesting how readable the commands were because I could easily tell what most of the commands could do before I even looked them up.  That made working with VYOS much easier than it could have been.
