@@ -95,4 +95,4 @@ Start with web01-dillon
 
 ## Reflection
 
-
+As a feature, syslog provides a lot of monitoring ability to a network.  While it may not directly prevent any harm from coming to the network, it allows admins to see traffic, messages, and actions on a website.  This could be helpful to determine what type of attack is being executed or even to log and save metadata.  In terms of an attack, if a web server goes down, the logs can be checked to see if maybe a high influx of messages from the same IP address arrived in quick succession which could indicate a DDoS attack.
