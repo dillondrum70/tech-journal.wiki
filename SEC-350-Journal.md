@@ -8,5 +8,5 @@ Network Security Controls
 ## Week of 9/4/2023
 
 * [[Logging Timezones]]
-* [[Organizing Syslog]]
+* [[Syslog]] - Updated
 * [[SSH Key-Based Authentication]]
