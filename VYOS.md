@@ -25,6 +25,11 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 * `set nat source rule 10 source address <address/netmask prefix>` configures the source address for the source of outbound traffic to the DMZ so NAT knows where the traffic is coming from.
 * `set nat source rule 10 translation address masquerade` tells NAT to use masquerade as the translation address instead of an IP address thus hiding the exact IP address used within the network.  Commit and save.
 
+9.
+* `set service dns forwarding listen-address <gateway address>` - Sets listening address to gateway address for the network
+* `set service dns forwarding allow-from <network address/mask>` - Sets forwarding to allow anything from the given network address (.0)
+* `set service dns forwarding system` - Complete dns forwarding
+
 ## Summary
 
 1. Plug in and set up the box as normal.  Be sure to enter configure mode and to commit and save all changes.
@@ -61,6 +66,9 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 * `set nat source rule 10 source address <address/mask>` - set the source IP address for NAT source rule 10
 * `set nat source rule 10 translation address masquerade` - tells NAT to mask the translated address
 * `show nat source rule 10` - shows data about nat source rule 10
+* `set service dns forwarding listen-address <gateway address>` - Sets listening address to gateway address for the network
+* `set service dns forwarding allow-from <network address/mask>` - Sets forwarding to allow anything from the given network address (.0)
+* `set service dns forwarding system` - Complete dns forwarding
 
 ## Reflection
 
