@@ -3,6 +3,10 @@ This page is an overview about configuring and using syslog to log activity on a
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/f01d67b2-8dee-462d-906b-66801bd3a725)
 
+## Pages
+
+* [[Initial Syslog Configuration]]
+
 ## Process
 
 ### Process for Initial Syslog Configuration
