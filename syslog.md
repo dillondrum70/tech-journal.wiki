@@ -1,9 +1,11 @@
 ## Overview
-This page is an overview about configuring and using syslog to log activity on a connected web server and how to configure said web server.  The machines being configured are log01-dillon and web01-dillon in the diagram below.  The goal and result is very simple when describing it.
+This page is an overview about configuring and using syslog to log activity on a connected web server and how to configure said web server.  The machines being configured are log01-dillon, web01-dillon, and mgmt01-dillon in the diagram below.  This documentation also covers how to log authpriv messages on linux, forward authentication events from a linux system, and forward authentication events from a VYOS system.
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/f01d67b2-8dee-462d-906b-66801bd3a725)
 
 ## Process
+
+### Initial Syslog Configuration
 Start with web01-dillon
 
 1. Start with the web server, connect the network adapter to the DMZ and start setting hostname and sudo account.  Use `hostnamectl set-hostname web01-dillon` to set the hosname then create a new user with `adduser dillon`.  `passwd dillon` allows you to set the password and `usermod -aG wheel dillon` to add the new account to the sudo group.
@@ -42,7 +44,18 @@ Start with web01-dillon
 
 13.  On web01-dillon, run `logger -t test TESTFROMWEB01TOLOG01`  to create a test log message.  Go back to log01-dillon and you can run `tail -f /var/log/messages` to see the test message and ensure it works.
 
+### Additional Authentication and Authpriv Events
+
+1. Start by configuring mgmt01-dillon:
+* Set hostname
+* Add new sudo user
+* Set the IP address (ensure it is manual and activated)
+* Restart the NetworkManager
+* Forward DNS (see [[Initial Syslog Configuration]])
+
 ## Summary
+
+### Initial Syslog Configuration
 
 1. Start and configure web01-dillon with hostname and sudo user.
 
@@ -69,6 +82,8 @@ Start with web01-dillon
 12.  Go to web01-dillon, install rsyslog, and add config info.
 
 13.  Check that logging is working correctly.
+
+### Additional Authentication and Authpriv Events
 
 ## Commands
 
