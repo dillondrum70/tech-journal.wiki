@@ -5,7 +5,7 @@ This page is an overview about configuring and using syslog to log activity on a
 
 ## Process
 
-### Process: Initial Syslog Configuration
+### Process for Initial Syslog Configuration
 Start with web01-dillon
 
 1. Start with the web server, connect the network adapter to the DMZ and start setting hostname and sudo account.  Use `hostnamectl set-hostname web01-dillon` to set the hosname then create a new user with `adduser dillon`.  `passwd dillon` allows you to set the password and `usermod -aG wheel dillon` to add the new account to the sudo group.
@@ -44,18 +44,18 @@ Start with web01-dillon
 
 13.  On web01-dillon, run `logger -t test TESTFROMWEB01TOLOG01`  to create a test log message.  Go back to log01-dillon and you can run `tail -f /var/log/messages` to see the test message and ensure it works.
 
-### Process: Additional Authentication and Authpriv Events
+### Process for Additional Authentication and Authpriv Events
 
 1. Start by configuring mgmt01-dillon:
 * Set hostname
 * Add new sudo user
 * Set the IP address (ensure it is manual and activated)
 * Restart the NetworkManager
-* Forward DNS (see [Initial Syslog Configuration](#process:-initial-syslog-configuration))
+* Forward DNS (see [Initial Syslog Configuration](#process-for-initial-syslog-configuration))
 
 ## Summary
 
-### Summary: Initial Syslog Configuration
+### Summary for Initial Syslog Configuration
 
 1. Start and configure web01-dillon with hostname and sudo user.
 
@@ -83,7 +83,7 @@ Start with web01-dillon
 
 13.  Check that logging is working correctly.
 
-### Summary: Additional Authentication and Authpriv Events
+### Summary for Additional Authentication and Authpriv Events
 
 ## Commands
 
