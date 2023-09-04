@@ -59,7 +59,7 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 ## Commands
 
-`wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf` - get the config file that will modify our log file structure (when placed in `/etc/rsyslog.d/`
+* `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf` - get the config file that will modify our log file structure (when placed in `/etc/rsyslog.d/`
 
 ### File Locations
 
