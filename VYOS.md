@@ -48,6 +48,8 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 
 8. Configure NAT rules then test.
 
+9. Configure DNS forwarding.
+
 ## Commands
 
 * `configure` - enter configuration mode, turns symbol after hostname from : to #
