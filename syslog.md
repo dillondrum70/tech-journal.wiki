@@ -51,7 +51,7 @@ Start with web01-dillon
 * Add new sudo user
 * Set the IP address (ensure it is manual and activated)
 * Restart the NetworkManager
-* Forward DNS (see [Initial Syslog Configuration](### Initial Syslog Configuration))
+* Forward DNS (see [Initial Syslog Configuration](###initial-syslog-configuration))
 
 ## Summary
 
