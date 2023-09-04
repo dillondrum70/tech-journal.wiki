@@ -3,7 +3,7 @@ Network Security Controls
 ## Week of 8/28/2030
 
 * [[VYOS]]
-* [[syslog]]
+* [[Syslog]]
 
 ## Week of 9/4/2023
 
