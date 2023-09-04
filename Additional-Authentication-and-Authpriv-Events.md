@@ -37,6 +37,10 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 9. Cat the file at `var/log/remote-syslog/web01-dillon/<year>.<month>.<day>.SEC350.log` to check that it is receiving correct logs.
 
+10. On web01-dillon, Add a new file at `/etc/rsyslog.d/sec350-cloent.conf` and add the following two lines:
+
+* `user.notice @<log01-address>` - Forward events to the log01 address
+
 ## Summary
 
 
