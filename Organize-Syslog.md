@@ -31,7 +31,7 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 6. Restart rsyslog on log01
 
-7. On `web01-dillon`, the linux server, run `logger -t <name>><description>` to create a test log message with the given name and description
+7. On web01-dillon, the linux server, run `logger -t <name>><description>` to create a test log message with the given name and description
 
 8. Back on log01-dillon, cd into `/etc/rsyslog.d/`, the directory for rsyslog, and run `ls -lR --color /var/log/remote-syslog/` to display all folders in the directory.  You should see web01-dillon.
 
@@ -59,13 +59,14 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 ## Commands
 
-### Rocky
-
-### VYOS
+`wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf` - get the config file that will modify our log file structure (when placed in `/etc/rsyslog.d/`
 
 ### File Locations
 
-* 
+* `/etc/rsyslog.d` - Rsyslog config directory
+* `/etc/rsyslog.conf` - Rsyslog main config file
+* `/var/log/remote-syslog/` - Location of directories for each device's remote syslogs, located within`/etc/rsyslog.d/
+* `<year>.<month>.<day>.<log type>.log` - File naming convention for logs in new organization
 
 ## Reflection
 
