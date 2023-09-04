@@ -9,23 +9,25 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 
 2. Once logged in to the default account, we can use `configure` to enter the configuration mode.  Here we can set the hostname with `set system host-name fw01-dillon`.  Then we `commit` and `save` our changes.
 
-3. We can use `show interfaces` to see what network interfaces we have at our fingertips.  Then we need to delete any DHCP addresses for specific interfaces with `delete interfaces ethernet eth0 address dhcp`.  Commit and save to reflect these changes.
+3. Change the password using `set system login user <username> authentication plaintext-password <password>`
 
-4. Use `set interfaces ethernet eth0 description SEC350-WAN` to set the interfaces description to SEC350-WAN.  We can use the same command to set the descriptions for eth1 and eth2.  Commit and save.
+4. We can use `show interfaces` to see what network interfaces we have at our fingertips.  Then we need to delete any DHCP addresses for specific interfaces with `delete interfaces ethernet eth0 address dhcp`.  Commit and save to reflect these changes.
 
-5. `set interfaces ethernet eth0 address <ipaddress/mask>` allows us to set the address that we'll use as the default gateway for the machines in this network and the networks subnet prefix to define the available addresses.  We repeat this for each network (WAN, DMZ, and LAN).
+5. Use `set interfaces ethernet eth0 description SEC350-WAN` to set the interfaces description to SEC350-WAN.  We can use the same command to set the descriptions for eth1 and eth2.  Commit and save.
 
-6. `set protocols static route 0.0.0.0/0 next-hop <WAN gateway address>` sets the default gateway for the firewall to pass traffic through this gateway.  Then we can use `set system name-server <WAN gateway address>` to set the DNS server to the firewall.  Commit and save.  We can ping to check connectivity at this stage.
+6. `set interfaces ethernet eth0 address <ipaddress/mask>` allows us to set the address that we'll use as the default gateway for the machines in this network and the networks subnet prefix to define the available addresses.  We repeat this for each network (WAN, DMZ, and LAN).
 
-7. Once a device is set up on the DMZ we can start creating NAT rules and test them with this new device.  Enter config mode on the firewall and we can start configuring the NAT rule to translate addresses between networks.
+7. `set protocols static route 0.0.0.0/0 next-hop <WAN gateway address>` sets the default gateway for the firewall to pass traffic through this gateway.  Then we can use `set system name-server <WAN gateway address>` to set the DNS server to the firewall.  Commit and save.  We can ping to check connectivity at this stage.
 
-8. 
+8. Once a device is set up on the DMZ we can start creating NAT rules and test them with this new device.  Enter config mode on the firewall and we can start configuring the NAT rule to translate addresses between networks.
+
+9. 
 * `set nat source rule 10 description "NAT FROM DMZ to WAN"` will set rule 10 description so we know what its purpose is.
 * `set nat source rule 10 outbound-interface eth0` sets the outbound interface to the WAN network so outbound traffic goes to the WAN.
 * `set nat source rule 10 source address <address/netmask prefix>` configures the source address for the source of outbound traffic to the DMZ so NAT knows where the traffic is coming from.
 * `set nat source rule 10 translation address masquerade` tells NAT to use masquerade as the translation address instead of an IP address thus hiding the exact IP address used within the network.  Commit and save.
 
-9.
+10.
 * `set service dns forwarding listen-address <gateway address>` - Sets listening address to gateway address for the network
 * `set service dns forwarding allow-from <network address/mask>` - Sets forwarding to allow anything from the given network address (.0)
 * `set service dns forwarding system` - Complete dns forwarding
@@ -36,27 +38,30 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 
 2. Set hostname and create a sudo user.
 
-3. Ensure all network adapters are seen by the device and remove DHCP addresses.
+3. Set password
 
-4. Set descriptions for networks for documentation purposes.
+4. Ensure all network adapters are seen by the device and remove DHCP addresses.
 
-5. Set gateway addresses for each network.
+5. Set descriptions for networks for documentation purposes.
 
-6. Set next-hop and DNS server.
+6. Set gateway addresses for each network.
 
-7. Get a test device on a connected network.
+7. Set next-hop and DNS server.
 
-8. Configure NAT rules then test.
+8. Get a test device on a connected network.
 
-9. Configure DNS forwarding.
+9. Configure NAT rules then test.
 
-## Commands
+10. Configure DNS forwarding.
+
+## Commands (VYOS)
 
 * `configure` - enter configuration mode, turns symbol after hostname from : to #
 * `set system host-name <hostname>` - set hostname
 * `commit` - commit changes
 * `save` - save changes
 * `exit` - exit config mode
+* `set system login user <username> authentication plaintext-password <password>` - set user password
 * `show interfaces` - displays network interfaces
 * `delete interfaces <type i.e. ethernet> <network name i.e eth0> address dhcp` - delete the dhcp address for a specific network
 * `set interfaces ethernet eth0 description SEC350-WAN` - set description of eth0
