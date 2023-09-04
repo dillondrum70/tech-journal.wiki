@@ -1,6 +1,10 @@
+## Overview
+This page is an overview about configuring and using syslog to log activity on a connected web server and how to configure said web server.  The machines being configured are log01-dillon and web01-dillon in the diagram below.
+
+![image](https://github.com/dillondrum70/tech-journal/assets/70776550/f01d67b2-8dee-462d-906b-66801bd3a725)
+
 ## Process
 
-### Process for Initial Syslog Configuration
 Start with web01-dillon
 
 1. Start with the web server, connect the network adapter to the DMZ and start setting hostname and sudo account.  Use `hostnamectl set-hostname web01-dillon` to set the hosname then create a new user with `adduser dillon`.  `passwd dillon` allows you to set the password and `usermod -aG wheel dillon` to add the new account to the sudo group.
@@ -39,30 +43,6 @@ Start with web01-dillon
 
 13.  On web01-dillon, run `logger -t test TESTFROMWEB01TOLOG01`  to create a test log message.  Go back to log01-dillon and you can run `tail -f /var/log/messages` to see the test message and ensure it works.
 
-### Process for Additional Authentication and Authpriv Events
-
-1. Start by configuring mgmt01-dillon:
-* Set hostname
-* Add new sudo user
-* Set the IP address (ensure it is manual and activated)
-* Restart the NetworkManager
-* Forward DNS (see [Initial Syslog Configuration](#process-for-initial-syslog-configuration)) but use NAT source rule 20
-* Set service DNS forwarding commands (see [Initial Syslog Configuration](#process-for-initial-syslog-configuration))
-
-2. Install Chrome Remote Desktop on mgmt01-Dillon
-* Log into chrome
-* Create new RDP session at https://remotedesktop.google.com/access
-
-3. From Chrome RDP, sign in and ssh into log01.
-
-4. Comment out the following lines in `/etc/rsyslog.conf`
-
-![image](https://github.com/dillondrum70/tech-journal/assets/70776550/29c4bb7f-abb4-47c9-afa1-a2e1871da5b6)
-
-5. Restart rsyslog on log01
-
-6. 
-
 ## Summary
 
 ### Summary for Initial Syslog Configuration
@@ -92,8 +72,6 @@ Start with web01-dillon
 12.  Go to web01-dillon, install rsyslog, and add config info.
 
 13.  Check that logging is working correctly.
-
-### Summary for Additional Authentication and Authpriv Events
 
 ## Commands
 
