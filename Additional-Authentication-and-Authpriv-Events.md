@@ -23,9 +23,19 @@ This page covers how to log authpriv messages on linux, forward authentication e
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/29c4bb7f-abb4-47c9-afa1-a2e1871da5b6)
 
-5. Restart rsyslog on log01
+5. Create a custom file in rsyslog and enter the following 
 
-6. 
+![image](https://github.com/dillondrum70/tech-journal/assets/70776550/bc4a700c-e9ea-42ba-8662-d0d0a75c91d7)
+
+This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf` 
+
+6. Restart rsyslog on log01
+
+7. On `web01-dillon`, the linux server, run `logger -t <name>><description>` to create a test log message with the given name and description
+
+8. Back on log01-dillon, cd into `/etc/rsyslog.d/`, the directory for rsyslog, and run `ls -lR --color /var/log/remote-syslog/` to display all folders in the directory.  You should see web01-dillon.
+
+9. Cat the file at `var/log/remote-syslog/web01-dillon/<year>.<month>.<day>.SEC350.log`
 
 ## Summary
 
@@ -41,4 +51,6 @@ This page covers how to log authpriv messages on linux, forward authentication e
 
 ## Reflection
 
+There were several hiccups in trying to execute these steps.  For one, I had my gateway address on fw01-dillon for the LAN network wrong.  I was missing a 0 and it took me a while to track it down because I though the issue was on mgmt01-dillon since I had only just configured it.  It turns out fw01-dillon was not configured correctly for LAN this whole time, but there was no device on the network to test with until now so I didn't know.  
 
+Another issue I ran into was certain logs not being created.  What I didn't realize was that I hadn't restarted rsyslog on web01-dillon or on fw01-dillon when I first tested their logging.  I was scanning the config files for errors when they were fine, the OS just didn't know they had changed yet.
