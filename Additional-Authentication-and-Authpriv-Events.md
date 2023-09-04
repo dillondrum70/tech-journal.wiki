@@ -72,11 +72,17 @@ This page covers how to log authpriv messages on linux, forward authentication e
 
 ### Rocky
 
+* `yum install tree` - Install the tree module
+* `tree <filepath>` - Display the file structure at <filepath> in a tree
+
 ### VYOS
+
+* `set system syslog host <log01 address> facility authpriv level info` - Allows authpriv events to be forwarded to log01-dillon
 
 ### File Locations
 
-* 
+* /etc/rsyslog.d/sec350-client.conf - Location of sec350-client config file on web01-dillon
+* `/etc/rsyslog.d/var/log/remote-syslog/` - Location of remote system logs on log01-dillon
 
 ## Reflection
 
