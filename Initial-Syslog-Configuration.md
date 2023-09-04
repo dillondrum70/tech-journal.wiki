@@ -45,8 +45,6 @@ Start with web01-dillon
 
 ## Summary
 
-### Summary for Initial Syslog Configuration
-
 1. Start and configure web01-dillon with hostname and sudo user.
 
 2. Configure network info.
