@@ -54,6 +54,20 @@ Start with web01-dillon
 * Forward DNS (see [Initial Syslog Configuration](#process-for-initial-syslog-configuration)) but use NAT source rule 20
 * Set service DNS forwarding commands (see [Initial Syslog Configuration](#process-for-initial-syslog-configuration))
 
+2. Install Chrome Remote Desktop on mgmt01-Dillon
+* Log into chrome
+* Create new RDP session at https://remotedesktop.google.com/access
+
+3. From Chrome RDP, sign in and ssh into log01.
+
+4. Comment out the following lines in `/etc/rsyslog.conf`
+
+![image](https://github.com/dillondrum70/tech-journal/assets/70776550/29c4bb7f-abb4-47c9-afa1-a2e1871da5b6)
+
+5. Restart rsyslog on log01
+
+6. 
+
 ## Summary
 
 ### Summary for Initial Syslog Configuration
