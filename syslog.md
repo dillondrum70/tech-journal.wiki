@@ -1,7 +1,7 @@
 ## Overview
 This page is an overview about configuring and using syslog to log activity on a connected web server and how to configure said web server.  The machines being configured are log01-dillon and web01-dillon in the diagram below.  The goal and result is very simple when describing it.
 
-![SEC350_Architecture](https://github.com/dillondrum70/tech-journal/assets/70776550/09d09fbd-0561-4a4f-8bd0-e999a04af493)
+![image](https://github.com/dillondrum70/tech-journal/assets/70776550/f01d67b2-8dee-462d-906b-66801bd3a725)
 
 ## Process
 Start with web01-dillon
