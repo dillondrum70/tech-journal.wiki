@@ -56,15 +56,33 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 ### Configure Authpriv for VYOS
 
-1. 
+1. Go to fw01-dillon and run `set system syslog host <log01 address> facility authpriv level info` to allow rsyslog to forward authpriv events from the firewall to log01.
+
+2. Restart rsyslog.
+
+3. `exit` fully until you are prompted to log in.
+
+4. RDP into fw01-dillon from mgmt01-dillon and be sure to fail a couple times for testing.
+
+5. Go to log01-dillon and `yum install tree` then cd into `/etc/rsyslog.d/var/log/remote-syslog/` and run `tree .` to check that the fw01-dillon folder has been added to the file structure and so too has the sshd.log file for fw01-dillon.
+
+6. Cat `/var/log/remote-syslog/fw01-dillon/<year>.<month>.<day>.sshd.log | grep invalid` to cat anything invalid
+
+7. Cat the file again without the grep and ensure you can see both successful and failed login attempts.
 
 ## Summary
 
+### Organize Syslog
 
+### Authpriv Events
+
+### Configure Authpriv for VYOS
 
 ## Commands
 
+### Rocky
 
+### VYOS
 
 ### File Locations
 
