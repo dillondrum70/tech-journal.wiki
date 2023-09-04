@@ -58,7 +58,7 @@ This is an overview of how to set up a VYOS machine, a console-based network app
 * `set system name-server <address>` - set dns server address
 * `set nat source rule 10 description “<description text>”` - set rule 10 description
 * `set nat source rule 10 outbound-interface <network adapter (eth0)>` - set outbound interface to eth0
-* `set nat source rule 10 outbound-interface source address <address>` - set the source IP address for NAT source rule 10
+* `set nat source rule 10 source address <address/mask>` - set the source IP address for NAT source rule 10
 * `set nat source rule 10 translation address masquerade` - tells NAT to mask the translated address
 * `show nat source rule 10` - shows data about nat source rule 10
 
