@@ -5,6 +5,8 @@ This page covers how to organize logs from rsyslog, log authpriv messages on lin
 
 ## Process
 
+### Organize Syslog
+
 1. Start by configuring mgmt01-dillon:
 * Set hostname
 * Add new sudo user
@@ -37,9 +39,24 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 9. Cat the file at `var/log/remote-syslog/web01-dillon/<year>.<month>.<day>.SEC350.log` to check that it is receiving correct logs.
 
-10. On web01-dillon, Add a new file at `/etc/rsyslog.d/sec350-cloent.conf` and add the following two lines:
+### Authpriv Events
 
-* `user.notice @<log01-address>` - Forward events to the log01 address
+1. On web01-dillon, Add a new file at `/etc/rsyslog.d/sec350-client.conf` and add the following two lines:
+
+* `user.notice @<log01-address>` - see [[Initial Syslog Configuration]]
+* `authpriv.* @172.16.50.5` - Forwards authpriv events to the log01-dillon server to be stored in logs
+
+2. Go to rw01-dillon and ssh into web01-dillon from there, failing purposefully to authenticate a couple times for testing.
+
+3. Go to mgmt01-dillon and ssh into log01-dillon.
+
+4.  Check logs at `/etc/rsyslog.d/var/log/remote-syslog/web01-dillon/` and use `ls` to see all files.  There should be a new file with "sshd" in the title.
+
+5. Cat the contents of the file with "sshd" in its title to make sure both successful AND failed login attempts are logged.
+
+### Configure Authpriv for VYOS
+
+1. 
 
 ## Summary
 
