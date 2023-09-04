@@ -1,5 +1,5 @@
 ## Overview
-This page covers how to log authpriv messages on linux, forward authentication events from a linux system, and forward authentication events from a VYOS system.  We are configuring mgmt01-dillon and dealing with every device in the diagram below in this page.
+This page covers how to organize logs from rsyslog, log authpriv messages on linux, forward authentication events from a linux system, and forward authentication events from a VYOS system.  We are configuring mgmt01-dillon and dealing with every device in the diagram below in this page.
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/f01d67b2-8dee-462d-906b-66801bd3a725)
 
@@ -35,7 +35,7 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 8. Back on log01-dillon, cd into `/etc/rsyslog.d/`, the directory for rsyslog, and run `ls -lR --color /var/log/remote-syslog/` to display all folders in the directory.  You should see web01-dillon.
 
-9. Cat the file at `var/log/remote-syslog/web01-dillon/<year>.<month>.<day>.SEC350.log`
+9. Cat the file at `var/log/remote-syslog/web01-dillon/<year>.<month>.<day>.SEC350.log` to check that it is receiving correct logs.
 
 ## Summary
 
@@ -52,5 +52,6 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 ## Reflection
 
 There were several hiccups in trying to execute these steps.  For one, I had my gateway address on fw01-dillon for the LAN network wrong.  I was missing a 0 and it took me a while to track it down because I though the issue was on mgmt01-dillon since I had only just configured it.  It turns out fw01-dillon was not configured correctly for LAN this whole time, but there was no device on the network to test with until now so I didn't know.  
-
 Another issue I ran into was certain logs not being created.  What I didn't realize was that I hadn't restarted rsyslog on web01-dillon or on fw01-dillon when I first tested their logging.  I was scanning the config files for errors when they were fine, the OS just didn't know they had changed yet.
+
+At the end of the day, these steps are very helpful.  With the new organization for logs, it is actually possible to see trends between files and activity organized by day as opposed to all that data being dumped into a single file.  Additionally, now for web01-dillon and fw01-dillon, I can see when someone attempts to log in and whether or not they succeeded.  I can also see when they log out.  This can be used to check which accounts were on the network at the time of a specific event.
