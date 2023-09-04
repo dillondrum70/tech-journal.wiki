@@ -46,13 +46,15 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 * `user.notice @<log01-address>` - see [[Initial Syslog Configuration]]
 * `authpriv.* @172.16.50.5` - Forwards authpriv events to the log01-dillon server to be stored in logs
 
-2. Go to rw01-dillon and ssh into web01-dillon from there, failing purposefully to authenticate a couple times for testing.
+2. Restart rsyslog.
 
-3. Go to mgmt01-dillon and ssh into log01-dillon.
+3. Go to rw01-dillon and ssh into web01-dillon from there, failing purposefully to authenticate a couple times for testing.
 
-4.  Check logs at `/etc/rsyslog.d/var/log/remote-syslog/web01-dillon/` and use `ls` to see all files.  There should be a new file with "sshd" in the title.
+4. Go to mgmt01-dillon and ssh into log01-dillon.
 
-5. Cat the contents of the file with "sshd" in its title to make sure both successful AND failed login attempts are logged.
+5.  Check logs at `/etc/rsyslog.d/var/log/remote-syslog/web01-dillon/` and use `ls` to see all files.  There should be a new file with "sshd" in the title.
+
+6. Cat the contents of the file with "sshd" in its title to make sure both successful AND failed login attempts are logged.
 
 ### Configure Authpriv for VYOS
 
@@ -62,7 +64,7 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 3. `exit` fully until you are prompted to log in.
 
-4. RDP into fw01-dillon from mgmt01-dillon and be sure to fail a couple times for testing.
+4. SSH into fw01-dillon from mgmt01-dillon and be sure to fail a couple times for testing.
 
 5. Go to log01-dillon and `yum install tree` then cd into `/etc/rsyslog.d/var/log/remote-syslog/` and run `tree .` to check that the fw01-dillon folder has been added to the file structure and so too has the sshd.log file for fw01-dillon.
 
@@ -74,9 +76,51 @@ This can be obtained by doing `wget https://raw.githubusercontent.com/gmcyber/se
 
 ### Organize Syslog
 
+1. Configure mgmt01-dillon
+
+2. Install Chrome RDP
+
+3. SSH into mgmt01-dillon with Chrome RDP from any device logged in with the given chrome email
+
+4. Comment out the specified lines for UDP and TCP syslog reception
+
+5. Get custom file for organizing file structure of logs and put it in the rsyslog configuration folder
+
+6. Restart rsyslog on log01-dillon
+
+7. Log a test message on web01-dillon
+
+8. Check for the folders and files in the new log folders on log01-dillon
+
+9. Cat the test log file the check for logged events
+
 ### Authpriv Events
 
+1. Add new rsyslog config file on web01-dillon with authpriv line
+
+2. Restart rsyslog
+
+3. SSH into web01-dillon from rw01-dillon and fail purposefully to generate events
+
+4. SSH into log01-dillon from mgmt01-dillon
+
+5. Check logs for new sshd file
+
+6. Cat contents of file to check
+
 ### Configure Authpriv for VYOS
+
+1. Run VYOS command to allow syslog to forward authpriv events
+
+2. Restart syslog
+
+3. Logout
+
+4. SSH into fw01-dillon from mgmt01-dillon and fail a couple times for testing
+
+5. Install tree and view folder file tree in `remote-syslog` folder
+
+6. Cat contents of sshd file for fw01-dillon to find anything invalid and test functionality
 
 ## Commands
 
