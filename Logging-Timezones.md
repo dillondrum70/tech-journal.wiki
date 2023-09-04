@@ -7,9 +7,11 @@ In this mini lab, I configured syslog on rw01-dillon, web01-dillon, and log01-di
 1. On each machine, start by navigating to `/etc/rsyslog.conf` and comment out the following line to disable standard time formatting:
 
 Ubuntu:
+
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/9407a9ca-b3a7-4cef-b5bf-d78afdf90759)
 
 Rocky:
+
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/5b0ba966-c855-44a3-a017-8dd175534130)
 
 2. To test, enter `logger -t test whattimeisit` with any description.
