@@ -9,3 +9,4 @@ Network Security Controls
 
 * [[Logging Timezones]]
 * [[Organizing Syslog]]
+* [[SSH Key-Based Authentication]]
