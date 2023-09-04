@@ -6,6 +6,7 @@ This page is an overview about configuring and using syslog to log activity on a
 ## Pages
 
 * [[Initial Syslog Configuration]]
+* [[Additional Authentication and Authpriv Events]]
 
 ## Process
 
