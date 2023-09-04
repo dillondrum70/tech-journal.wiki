@@ -4,3 +4,8 @@ Network Security Controls
 
 * [[VYOS]]
 * [[syslog]]
+
+## Week of 9/4/2023
+
+* [[Logging Timezones]]
+* [[Organizing Syslog]]
