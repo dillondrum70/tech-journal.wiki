@@ -6,5 +6,6 @@ This is the main page for configuring syslog and other syslog-related pages.  Be
 ## Pages
 
 * [[Initial Syslog Configuration]]
+* [[Logging Timezones]]
 * [[Organize Syslog]]
 * [[Additional Authentication and Authpriv Events]]
