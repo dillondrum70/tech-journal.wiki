@@ -9,3 +9,7 @@ Network Security Controls
 
 * [[Syslog]] - Updated with Logging Timezones, Organizing Syslog, and Additional Authentication and Authpriv Events
 * [[SSH Key-Based Authentication]]
+
+## Week of 9/11/2023
+
+* [[Segmentation]]
