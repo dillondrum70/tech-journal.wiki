@@ -28,14 +28,25 @@ This page covers the process of going from the previously unsegmented network to
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/b68d1fce-d775-4d50-b01b-68e6f9bd10ce)
 
+10. `netplan apply` to apply changes.  Now the network should be working so we can use `curl <web address> | head -n 10` to print the first 10 lines of the web page from the DMZ to check connectivity.
+
+11. Use `rm <filepath>` to remove the `sec350-client.conf` and `sec350.conf` files from `/etc/rsyslog.d` on web01 to get rid of the syslog configuration.
+
+12. Use `delete system syslog host <log01 address> facility authpriv level info` to get rid of the syslog configuration on fw01-dillon.
 
 ## Summary
 
-
+1.
 
 ## Commands
 
+### Linux
 
+* `<command> > <filepath>` - outputs command output to a file
+
+### VYOS
+
+* `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"` displays the firewall configuration commands
 
 ## Reflection
 
