@@ -29,11 +29,23 @@ This page includes steps for installation and setup of Wazuh and a Wazuh agent.
 
 # Summary
 
-1. 
+1. Curl and install wazuh.
+
+2. Visit the Wazuh webpage on web01.
+
+3. Create a new linux group
+
+4. Add a new agent for web01 and run all the commands on web01.
+
+5. Visit the agents page to see the new agent.
+
+6. Create a test security event.
 
 # Commands
 
 `curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i` - install wazuh
+`sudo WAZUH_MANAGER='<wazuh address>' WAZUH_AGENT_GROUP='linux' yum install https://packages.wazuh.com/4.x/yum/wazuh-agent-4.3.11-1.x86_64.rpm` - Command to first run on web01
 
 # Reflection
 
+Wazuh is a very powerful tool. Not only is installation very easy, but it organizes your logs very effectively.  Any potentially dangerous security events are marked as such which makes logging much more effective.  Logs are all well and good, but if you have to scan through noise to find anything that is actually dangerous, you open yourself up to attack because your logs become functionally useless when you can't find the important data.
