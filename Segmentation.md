@@ -62,6 +62,10 @@ This page covers the process of going from the previously unsegmented network to
 * `<command> > <filepath>` - outputs command output to a file
 * `tracepath <address>` - Same as windows trace route, returns path packets take to get to address
 
+### Ubuntu
+
+* `netplan apply` - Apply changes to the netplan config file
+
 ### VYOS
 
 * `set protocols rip interface <network adapter i.e. eth2>` - sets network adapter protocols to rip
