@@ -36,18 +36,43 @@ This page covers the process of going from the previously unsegmented network to
 
 ## Summary
 
-1.
+1. Setup wks01-dillon on LAN.
+
+2. Configure nat source rule 30 on fw01-dillon.
+
+3. Set up fw-mgmt-dillon between LAN and MGMT.
+
+4. Set up mgmt02-dillon on MGMT.
+
+5. Enable rip on fw01-dillon and fw-mgmt-dillon.
+
+6. Turn of log01-dillon.
+
+7. Set up wazuh-dillon.
+
+8. Make sure to apply netplan changes.
+
+9. Remove syslog configurations on web01-dillon and fw01-dillon.
 
 ## Commands
 
 ### Linux
 
+* `rm <filepath>` - Remove file
 * `<command> > <filepath>` - outputs command output to a file
+* `tracepath <address>` - Same as windows trace route, returns path packets take to get to address
 
 ### VYOS
 
+* `set protocols rip interface <network adapter i.e. eth2>` - sets network adapter protocols to rip
+* `set protocols rip network <network address/masn>` - sets address of network to share routes to/with
+* `delete system syslog host <log01 address> facility authpriv level info` - Get rid of syslog authpriv configuration
 * `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"` displays the firewall configuration commands
+
+### File Locations
+
+* `/etc/netplan/00-installer-config.yaml` - Location of network config for netplan
 
 ## Reflection
 
-
+Network segmentation vastly improves the security of a network.  Attackers will have a harder time moving throughout the network if they have to get past more firewalls and, possibly the most important thing, their activity is logged on those firewalls.  Every defense should be designed around the assumption that an attacker will get in.  If they can get in without ever going through a firewall, IDS, or other network device, then their activity will not be logged.  Logs allow us to catch suspicious activity before its purpose can be fully realized.  By segmenting the network, it makes it more secure.  There are more controls that can be added to further increase security as well.
