@@ -13,3 +13,4 @@ Network Security Controls
 ## Week of 9/11/2023
 
 * [[Segmentation]]
+* [[Wazuh]]
