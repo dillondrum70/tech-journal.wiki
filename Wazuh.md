@@ -69,4 +69,4 @@ This page includes steps for installation and setup of Wazuh and a Wazuh agent.
 
 # Reflection
 
-Wazuh is a very powerful tool. Not only is installation very easy, but it organizes your logs very effectively.  Any potentially dangerous security events are marked as such which makes logging much more effective.  Logs are all well and good, but if you have to scan through noise to find anything that is actually dangerous, you open yourself up to attack because your logs become functionally useless when you can't find the important data.
+Wazuh is a very powerful tool. Not only is installation very easy, but it organizes your logs very effectively.  Any potentially dangerous security events are marked as such which makes logging much more effective.  Logs are all well and good, but if you have to scan through noise to find anything that is actually dangerous, you open yourself up to attack because your logs become functionally useless when you can't find the important data.  The Agent data is stored in the `/var/ossec/etc/ossec.conf` file in YAML format.
