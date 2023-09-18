@@ -26,14 +26,30 @@ LAN to MGMT
 Start on `fw01-dillon`
 
 1. Initialize firewalls
-* Use `set zone-policy zone WAN interface eth0` and repeat this command for DMZ/eth1 and LAN/eth2 to set up the policy zones
-* Use `set firewall name WAN-to-DMZ default-action drop` for each firewall (DMZ-to-WAN, LAN-to-WAN, etc.)
+* Use `set zone-policy zone WAN interface eth0` and repeat this command for DMZ/eth1 and LAN/eth2 to set up the policy zones.
+* Use `set firewall name WAN-to-DMZ default-action drop` for each firewall (DMZ-to-WAN, LAN-to-WAN, etc.) to set their default action to drop packets which disables all network traffic until rules are added giving us fine-grain control.
+* Use `set firewall name WAN-to-DMZ enable-default-log` for each firewall to set their default logging to enabled.
+* and finally `set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN` allows you to assign firewalls to their respective zones.
+
+2. Using `tail -f /var/log/messages | grep WAN` after pinging `web01-dillon` from `rw01-dillon` shows us the log file entries on `fw01-dillon` with WAN in them.  We can use this message file to debug the firewall later as well.
+
+3. Create a rule to allow inbound HTTP traffic from WAN to DMZ for `web01-dillon`:
+* `set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"` - set the description of what the rule is
+* `set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3` - Only allow traffic going to `web01-dillon`
+* `set firewall name WAN-to-DMZ rule 10 action accept` - sets the action for this rule to accept the packet if the data matches
+* `set firewall name WAN-to-DMZ rule 10 destination port 80` - Only allow HTTP traffic
+* `set firewall name WAN-to-DMZ rule 10 protocol tcp` - Packet must use TCP to be accepted
 
 # Summary
 
 
 # Commands
 
+* `set firewall name <name> rule <rule num> description "<description>"` - set the description of what the rule is
+* `set firewall name <name> rule <rule num> dest address <address>` - set the destination address a packet must be coming from for this rule to apply.
+* `set firewall name <name> rule <rule num> action accept` - sets the action for this rule to accept the packet if the data matches
+* `set firewall name <name> rule <rule num> dest port <port num>` - set the destination port a packet must be coming from for this rule to apply
+* `set firewall name <name> rule <rule num> protocol <tcp, udp, or tcp_udp>` - set protocol a packet must use for this rule to apply
 
 # Reflection
 
