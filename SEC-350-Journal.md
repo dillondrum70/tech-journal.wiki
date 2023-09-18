@@ -14,3 +14,7 @@ Network Security Controls
 
 * [[Segmentation]]
 * [[Wazuh]]
+
+## Week of 9/18/2023
+
+* [[Network Firewalls]]
