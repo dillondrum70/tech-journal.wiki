@@ -10,9 +10,5 @@
 
 
 
-### Ubuntu
-
-
-
 # Reflection
 
