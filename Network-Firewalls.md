@@ -40,6 +40,9 @@ Start on `fw01-dillon`
 * `set firewall name WAN-to-DMZ rule 10 destination port 80` - Only allow HTTP traffic
 * `set firewall name WAN-to-DMZ rule 10 protocol tcp` - Packet must use TCP to be accepted
 
+4. On the DMZ to WAN firewall:
+* 
+
 # Summary
 
 
@@ -50,6 +53,7 @@ Start on `fw01-dillon`
 * `set firewall name <name> rule <rule num> action accept` - sets the action for this rule to accept the packet if the data matches
 * `set firewall name <name> rule <rule num> dest port <port num>` - set the destination port a packet must be coming from for this rule to apply
 * `set firewall name <name> rule <rule num> protocol <tcp, udp, or tcp_udp>` - set protocol a packet must use for this rule to apply
+* `set firewall name <name> rule <rule num> state established enable` - enables established connections to pass traffic back and forth, but not initiate so that initiation of connections can be handled by more precise rules
 
 # Reflection
 
