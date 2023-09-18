@@ -55,14 +55,40 @@ Rule 1 is typically used to accept all traffic or to only accept established con
 8. In this case, we set a rule on DMZ-to-LAN with the accept action, tcp protocol, the destination address of the `wazuh-dillon`, and we can set multiple ports with `set firewall name DMZ-to-LAN rule 10 dest port 1514,1515`.
 
 9. Set up the default action and enable logging for the WAN-to-LAN firewall and vice versa for LAN-to-WAN.  Then set rule 1 to accept and state established enable to allow established connections to talk.
+* On LAN-to-WAN, accept all connections with rule 1 by using `action accept`
+* On WAN-to-LAN, accept established conenctions with `action accept` and `set established enabled` so traffic can come through WAN but only if LAN initiated the connection
+
+10. Create a rule for the destination address of `web01-dillon` using `dest address <address>`, port 80 with `dest port 80`, using tcp with `protocol tcp`, and `action accept` to allow http traffic from `web01-dillon` to LAN.
+
+11. Enable SSH from `mgmt01-dillon` on port 22/tcp using the corresponding set firewall commands for protocol and destination port.  On this same rule, we set the source address to that of `mgmt01-dillon` and `action accept`.  This allows `mgmt01-dillon` to pass SSH traffic from the LAN to the DMZ only on port 22 and only from that address.  This limits who has SSH access across the network.
+
+12. If we purposefully fail an SSH with an invalid username from `mgmt01-dillon` to `web01-dillon` then we can see the security event on wazuh.
+* MAKE SURE that you have the correct time frame selected in the security events window and if the agent is disconnected, try restarting the `wazuh-agent` service on `web01-dillon`.
+
+13. The last step is to handle traffic between MGMT and LAN.  Here we only have two interfaces so we have two firewalls. On LAN-to-MGMT:
+* Set rule 1 to accept all established connections as per usual
+* Create a rule with the destination address to wazuh and destination ports with 1514,1515 (tcp) to allow wazuh traffic
+* Create a rule with destination address to wazuh and port 443/tcp to allow traffic from `mgmt01-dillon` on the LAN to wazuh
+* Create a port with destination address to wazuh and destination port 22 to allow SSH traffic from LAN to wazuh
+
+14. On MGMT-to-LAN:
+* Set rule 1 to accept all established connections
+* Create a rule that allows MGMT to initiate a connection to LAN with `set firewall name MGMT-to-LAN rule <num> dest address <address/netmask>` making sure the address is that of the network
+* Create a similar rule as above but using the DMZ network address and netmask instead to allow MGMT to initiate connections to the DMZ.
+
+Setting a source rule with the destination address of the network and nothing else allows any device on the current network (MGMT) to initiate a connection with any device on the destination network (DMZ) so this should be used somewhat carefully.
+
+15. By the end of steps 13 and 14, you should be able to `wget http://172.16.50.3` to access `web01-dillon`, you should be able to ping `mgmt01-dillon`, but you should not be able to ping outside of the network through WAN because of the firewall rules.
 
 # Summary
+
 
 
 # Commands
 
 * `set firewall name <name> rule <rule num> description "<description>"` - set the description of what the rule is
 * `set firewall name <name> rule <rule num> <dest, source> address <address>` - set the destination or source address a packet must be coming from for this rule to apply.
+  *  * `set firewall name <name> rule <num> <dest, source> address <network address/netmask>` - references an entire network instead of a specific machine
 * `set firewall name <name> rule <rule num> action accept` - sets the action for this rule to accept the packet if the data matches
 * `set firewall name <name> rule <rule num> <dest, source> port <port num>` - set the destination or source port a packet must be coming from for this rule to apply
   * `set firewall name <name> rule <num> dest port <port num>,<port num>` - Add multiple ports
@@ -75,3 +101,8 @@ Rule 1 is typically used to accept all traffic or to only accept established con
 
 # Reflection
 
+These firewall rules supply a network security admin with a lot of tight control over the network.  It is a sort of puzzle to find least privileges in a way that doesn't sacrifice security entirely but also doesn't hamper employees ability to do their jobs.  Having the LAN able to initiate any traffic with WAN is a huge security risk because employees could visit any site and compromise their computer.  
+
+Once an attacker is on the LAN, they can try to get access to the DMZ, `mgmt01-dillon` for SSH privileges into the MGMT network, and more.  The firewalls have the huge benefit of logging all of these actions though.  Whenever an attacker moves across the network and gains more access, more security events are logged on wazuh which increases the likelihood that the breach will be spotted before the attacker reaches their goal and extracts data.
+
+This was actually kind of fun because the firewall rules made so much sense working with VyOS and they add so much security.  Obviously, we can add more security controls on top of this to prevent a breach through something like the LAN.
