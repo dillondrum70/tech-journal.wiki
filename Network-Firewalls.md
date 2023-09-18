@@ -48,9 +48,13 @@ Rule 1 is typically used to accept all traffic or to only accept established con
 
 5. Use `show firewall name <name>` to view firewall rules for the named firewall and `show zone-policy zone <name>` to show conencted zone-policies and their firewalls.  This shows us the current state of our zones and firewalls.
 
-6. Set the default-action to drop and enable loggin for LAN-to-DMZ and DMZ-to-LAN then assign their firewall zones to each other.
+6. Set the default-action to drop and enable logging for LAN-to-DMZ and DMZ-to-LAN then assign their firewall zones to each other.
 
+7. To figure out how we might enable wazuh through the firewall, we know that it uses TCP ports 1514 and 1515 so we can grep through `/var/log/messages` to find any entries with the string "SPT=151".  Then we use the information from that log to inform how we might create a firewall rule.
 
+8. In this case, we set a rule on DMZ-to-LAN with the accept action, tcp protocol, the destination address of the `wazuh-dillon`, and we can set multiple ports with `set firewall name DMZ-to-LAN rule 10 dest port 1514,1515`.
+
+9. Set up the default action and enable logging for the WAN-to-LAN firewall and vice versa for LAN-to-WAN.  Then set rule 1 to accept and state established enable to allow established connections to talk.
 
 # Summary
 
@@ -58,9 +62,10 @@ Rule 1 is typically used to accept all traffic or to only accept established con
 # Commands
 
 * `set firewall name <name> rule <rule num> description "<description>"` - set the description of what the rule is
-* `set firewall name <name> rule <rule num> dest address <address>` - set the destination address a packet must be coming from for this rule to apply.
+* `set firewall name <name> rule <rule num> <dest, source> address <address>` - set the destination or source address a packet must be coming from for this rule to apply.
 * `set firewall name <name> rule <rule num> action accept` - sets the action for this rule to accept the packet if the data matches
-* `set firewall name <name> rule <rule num> dest port <port num>` - set the destination port a packet must be coming from for this rule to apply
+* `set firewall name <name> rule <rule num> <dest, source> port <port num>` - set the destination or source port a packet must be coming from for this rule to apply
+  * `set firewall name <name> rule <num> dest port <port num>,<port num>` - Add multiple ports
 * `set firewall name <name> rule <rule num> protocol <tcp, udp, or tcp_udp>` - set protocol a packet must use for this rule to apply
 * `set firewall name <name> rule <rule num> state established enable` - enables established connections to pass traffic back and forth, but not initiate so that initiation of connections can be handled by more precise rules
 
