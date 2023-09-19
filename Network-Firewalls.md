@@ -82,7 +82,35 @@ Setting a source rule with the destination address of the network and nothing el
 
 # Summary
 
+1. Initialize firewalls
 
+2. Check for firewall logs with a test ping.
+
+3. Create a rule for inbound HTTP traffic from WAN to DMZ for `web01-dillon`.
+
+4. Accept established connections from DMZ to WAN.
+
+5. Show information on the firewall rules and zones to check your work.
+
+6. Set default actions on LAN to DMZ firewall and vice versa.
+
+7. Determine how to enable wazuh through the firewall using message logs.
+
+8. Enable traffic from DMZ to wazuh on port 1514,1515.
+
+9. Accept all connections from LAN to WAN and established connections from WAN to LAN.
+
+10. Allow HTTP traffic from `web01-dillon` to LAN.
+
+11. Enable SSH from `mgmt01-dillon` on port 22/tcp to the DMZ.
+
+12. Check firewall rules by failing an SSH login from `mgmt01-dillon` to `web01-dillon` and see the event on wazuh.
+
+13. Set up MGMT to LAN with allow all established conenctions, wazuh destination for LAN, `mgmt01-dillon`, and allow SSH from LAN to wazuh.
+
+14. Set up LAN to MGMT to allow all established conenctions, allow MGMT to initiate connection to LAN, and allow MGMT to initiate connections to DMZ.
+
+15. Check you can wget the web server http address, ping `mgmt01-dillon`, and can't ping outside of WAN all from MGMT network.
 
 # Commands
 
