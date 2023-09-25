@@ -37,12 +37,33 @@ Start on `fw01-dillon`
 
 # Summary
 
+1. Allow established connections from WAN-to-DMZ
 
+2. Add temporary software update rule to DMZ-to-WAN
+
+3. Install mod_security and php
+
+4. Ensure the installation was successful
+
+5. Ensure `rw01` can reach `web01` before continuing
+
+6. Add a shell.php file and get the link for a simple php shell
+
+7. Curl the link into the shell.php file
+
+8. On `rw01` navigate to the shell and enter test commands including one that requires sudo
+
+9. Find the error for the forbidden command on web01
+
+10. Find the error for the forbidden command on wazuh
 
 # Commands
 
-
-
+* `curl <raw php shell link> >> <file name>` - print the results of a curl into a file
+* `/sbin/ifconfig` - specific path for ifconfig command
+* `sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y` - install mod_security and php
+* `cat /etc/httpd/logs/error_log | grep ModSecurity` - Find mod_security errors on `web01`
 
 # Reflection
 
+WAF tools like mod_security provide a lot of extra defense that standard firewalls do not.  A standard firewall would let malicious commands through because they do not check the contents.  A web application firewall is necessary to catch those more minute details and it gives admins a lot of power to be able to check contents of what is coming through rather than just where it is coming from and where it is going.  The process to set this up was very simple and easy which was helpful.  Anybody should be able to to do this to give their web servers basic protection.
