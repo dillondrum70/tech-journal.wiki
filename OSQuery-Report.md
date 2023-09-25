@@ -2,6 +2,11 @@
 
 OSQueryis a service with both a CLI and a daemon that allows users to query and monitor data from the OS.  It does so by creating a database system which users can interact with to query for data.
 
+# Report Video
+
+[![Report Video](http://img.youtube.com/vi/1Cp4DdMjHq4/0.jpg)](https://youtu.be/1Cp4DdMjHq4)
+
+
 # Features
 
 The CLI allows you to do this in one-off commands while the daemon allows you to automate the process with scheduled events that output to logs.  An example of what you could do with this tool that we'll be using throughout the setup process is to see devices that do not have associated binaries.  One reason why a device might not have binaries is to make it harder to find if it is malware.  This command was executed in the CLI.
