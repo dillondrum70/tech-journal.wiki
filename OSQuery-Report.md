@@ -35,7 +35,8 @@ Use `osqueryi` to open the CLI and ensure that the installation was successful.
 
 ### Differential Config File Example
 
-```{
+```
+{
   "options": {
     "host_identifier": "hostname",
     "schedule_splay_percent": 10
