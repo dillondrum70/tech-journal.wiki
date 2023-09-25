@@ -1,6 +1,6 @@
 # Overview
 
-osquery is a service with both a CLI and a daemon that allows users to query and monitor data from the OS.  It does so by creating a database system which users can interact with to query for data.
+OSQueryis a service with both a CLI and a daemon that allows users to query and monitor data from the OS.  It does so by creating a database system which users can interact with to query for data.
 
 # Features
 
@@ -11,6 +11,11 @@ The CLI allows you to do this in one-off commands while the daemon allows you to
 Another command you might use is one that prints out all of the processes that are listening on ports.
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/248e2a16-c432-4048-bbbf-30ae653e5366)
+
+
+### Logging Features
+
+OSQuery
 
 # Installation Process
 
