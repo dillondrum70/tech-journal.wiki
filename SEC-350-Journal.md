@@ -22,4 +22,4 @@ Network Security Controls
 ## Weel pf 9/25/2023
 
 * [[Wazuh WAF]]
-* [[osquery Report]]
+* [[OSQuery Report]]
