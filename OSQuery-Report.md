@@ -15,7 +15,10 @@ Another command you might use is one that prints out all of the processes that a
 
 ### Logging Features
 
-OSQuery
+OSQuery is an effective intrusion detection system that allows you to set up your own scheduled security events then logs those events to a file.  There are two main types of scheduled events:
+
+* **Differential** - Only logs data when that data changes, regardless of the interval.  The interval only controls how often we check for a change.
+* **Snapshot** - Logs all data we ask for to the log file at every interval.  Less space efficient and more verbose.
 
 # Installation Process
 
@@ -30,6 +33,20 @@ Use `osqueryi` to open the CLI and ensure that the installation was successful.
 
 # Configuration
 
+### Differential Config File Example
+
+```{
+  "options": {
+    "host_identifier": "hostname",
+    "schedule_splay_percent": 10
+  },
+  "schedule": {
+    "monitor_processes_without_binaries": {
+      "query": "SELECT name, path, pid FROM processes WHERE on_disk = 0;",
+      "interval": 10
+    }
+  }
+}```
 
 
 # Pros and Cons
