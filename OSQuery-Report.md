@@ -180,9 +180,9 @@ Wazuh can be configured to automate the queries to OSQuery.  This affords us a v
 
 * Wazuh Agent Log File - '/var/ossec/logs/ossec.log`
 
-# Reflection
+# Review
 
-OSQuery is a very powerful tool that is good to fit the needs of many networks as long as you are aware of the risks for storage space and other issues. For the size of the current ntwork, OSQuery is perfect.  The ability to create our own security events and query data from the OS is invaluable for security. 
+OSQuery is a very powerful tool that is good to fit the needs of many networks as long as you are aware of the risks for storage space and other issues. For the size of the current ntwork and incoming traffic, OSQuery is perfect.  It would not scale very well with traffic.  Regardless of the shortcomings of OSQuery, the ability to create our own security events and query data from the OS is invaluable for security.
 
 # References
 
