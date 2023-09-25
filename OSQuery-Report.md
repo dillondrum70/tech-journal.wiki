@@ -46,7 +46,7 @@ Use `osqueryi` to open the CLI and ensure that the installation was successful.
       "interval": 10
     }
   }
-}```
+} ```
 
 
 # Pros and Cons
