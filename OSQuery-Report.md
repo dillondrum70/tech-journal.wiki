@@ -184,7 +184,7 @@ Wazuh can be configured to automate the queries to OSQuery.  This affords us a v
 * OSQuery Snapshot Log File - `/var/log/osquery/osqueryd.snapshots.log`
 * OSQuery Error File - `/var/log/osquery/osqueryd.ERROR`
 
-* Wazuh Agent Log File - '/var/ossec/logs/ossec.log`
+* Wazuh Agent Log File - `/var/ossec/logs/ossec.log`
 
 # Review
 
