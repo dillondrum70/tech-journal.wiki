@@ -2,10 +2,9 @@
 
 OSQueryis a service with both a CLI and a daemon that allows users to query and monitor data from the OS.  It does so by creating a database system which users can interact with to query for data.
 
-# Report Video
+# Report Video - Click to View
 
 [![Report Video](http://img.youtube.com/vi/1Cp4DdMjHq4/0.jpg)](https://youtu.be/1Cp4DdMjHq4)
-Click to View
 
 # Features
 
