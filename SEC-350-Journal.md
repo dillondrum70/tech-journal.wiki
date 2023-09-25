@@ -18,3 +18,7 @@ Network Security Controls
 ## Week of 9/18/2023
 
 * [[Network Firewalls]]
+
+## Weel pf 9/25/2023
+
+* [[Wazuh WAF]]
