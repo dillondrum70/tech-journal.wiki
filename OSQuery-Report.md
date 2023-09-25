@@ -165,11 +165,24 @@ Wazuh can be configured to automate the queries to OSQuery.  This affords us a v
 
 # Commands
 
+* `curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery` - Curl the key for OSQuery
+* `dnf config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo` - Add the repo for OSQuery
+* `dnf repolist | grep osquery` - Ensure you have to repo for OSQuery
+* `dnf --enablerepo osquery-s3-rpm-repo install osquery -y` - Install OSQuery
+* `osqueryi` - Open osquery
 
+### File Paths
+
+* OSQuery config Path - `/etc/osquery/osquery.conf`
+* OSQuery Differential Log File - `/var/log/osquery/osqueryd.results.log`
+* OSQuery Snapshot Log File - `/var/log/osquery/osqueryd.snapshots.log`
+* OSQuery Error File - `/var/log/osquery/osqueryd.ERROR`
+
+* Wazuh Agent Log File - '/var/ossec/logs/ossec.log`
 
 # Reflection
 
-
+OSQuery is a very powerful tool that is good to fit the needs of many networks as long as you are aware of the risks for storage space and other issues. For the size of the current ntwork, OSQuery is perfect.  The ability to create our own security events and query data from the OS is invaluable for security. 
 
 # References
 
