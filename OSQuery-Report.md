@@ -5,7 +5,7 @@ OSQueryis a service with both a CLI and a daemon that allows users to query and 
 # Report Video
 
 [![Report Video](http://img.youtube.com/vi/1Cp4DdMjHq4/0.jpg)](https://youtu.be/1Cp4DdMjHq4)
-
+Click to View
 
 # Features
 
