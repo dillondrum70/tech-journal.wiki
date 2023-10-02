@@ -85,18 +85,32 @@ Start with rw01-dillon
 
 20. Reload the wazuh tab on mgmt01 and you can see the new agent listed.
 
-## Summary
-
-
-
 ## Commands
 
+This section does not detail or explain some commands that are listed in other areas of documentation (though they may be found in the steps above).
 
+* `ip route del <address/netmask>` - delete the ip route to the DMZ so we do not have a static route
+
+* `set nat destination rule <num> dest port <port>` - sets relevant target destination port
+* `set nat destination rule <num> description "<description>"` - description for rule
+* `set nat destination rule <num> inbound-interface <interface name (i.e. eth0)>` - interface traffic is coming in through
+* `set nat destination rule <num> protocol tcp` - chooses tcp protocol for packet protocol type
+* `set nat destination rule <num> translation address <address>` - Sets address translation uses
+* `set nat destination rule <num> translation port <port>` - Sets port translation uses
+
+* `ssh-keygen -t rsa -f ~/.ssh/id_rsa` - Creates a new key pair using rsa (`-t`) and places the generated file in `~/.ssh/id_rsa` using the `-f` flag
+
+* `chmod -R <###> <file path>` - Sets permisions for a file
+
+* `passwd -d <username>` - Disables password for an account
+
+* `ssh -i .ssh/dillon-jump dillon-jump@<fw01 address>` - Uses passwordless user to ssh
 
 ### File Locations
 
-
+* `/etc/netplan/00-installer-config.yaml` - netplan configuration file on Ubuntu
+* `~/.ssh/id_rsa` - location of keys, may need to be added
 
 ## Reflection
 
-
+The lab gave me a lot of issues.  One of the hardest things was determining which firewall zones needed special rules to allow or disallow SSH.  Additionally, creating an ssh key caused a lot of issues.  Mainly, trying to figure out the issues that showed up with SSH while trying to do the rsa keys at the same time slowed down progress.  I figured out that I needed to tweak the firewall temporarily to allow SSH traffic in order to copy the public key from rw01 to jump.  The research itself took a long time to figure out how to do everything.  There is good documentation out there, but piecing it together in a certain way to get it to do what you want to is difficult.
