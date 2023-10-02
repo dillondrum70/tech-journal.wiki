@@ -1,6 +1,6 @@
 ## Overview
 
-This page provides an overview for port forwarding a jump box and configuring that Ubuntu box with Wazuh.
+This page provides an overview for port forwarding a jump box on LAN and configuring that Ubuntu box with Wazuh.
 
 
 
