@@ -19,7 +19,11 @@ Network Security Controls
 
 * [[Network Firewalls]]
 
-## Weel pf 9/25/2023
+## Week of 9/25/2023
 
 * [[Wazuh WAF]]
 * [[OSQuery Report]]
+
+## Week of 10/2/2023
+
+* [[Port Forwarding & Jump Box Configuration]]
