@@ -58,7 +58,7 @@ If it failed, the log will be continually retrying the handshake.
 
 12. Back on traveler, instead of going through the firewall, now we ssh through the vpn to the jump box with `ssh -N -L 13389:<mgmt02 address>:3389 10.100.0.1 -l dillon-jump -i dillon-jump -v`
 
-13. RDP with `1277.0.0.1:13389` to finish the process and rdp into mgmt02.
+13. RDP with `127.0.0.1:13389` to finish the process and rdp into mgmt02.
 
 ## Commands
 
