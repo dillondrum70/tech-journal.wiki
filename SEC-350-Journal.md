@@ -27,3 +27,7 @@ Network Security Controls
 ## Week of 10/2/2023
 
 * [[Port Forwarding & Jump Box Configuration]]
+
+## Week of 11/6/2023
+
+* [[Wireguard VPN]]
