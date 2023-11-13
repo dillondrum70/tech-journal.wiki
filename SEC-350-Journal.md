@@ -31,3 +31,7 @@ Network Security Controls
 ## Week of 11/6/2023
 
 * [[Wireguard VPN]]
+
+## Week of 11/13/2023
+
+* [[Wazuh Windows Logging]]
