@@ -35,3 +35,7 @@ Network Security Controls
 ## Week of 11/13/2023
 
 * [[Wazuh Windows Logging]]
+
+## Week of 11/27/2023
+
+* [[Zeek]]
