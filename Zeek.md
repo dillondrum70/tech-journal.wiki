@@ -12,6 +12,19 @@ This page provides an overview for installing and configuring Zeek onto an Ubunt
 
 ![image](https://github.com/dillondrum70/tech-journal/assets/70776550/eb467a82-5ed2-49cf-81e3-47aa8f4c46ca)
 
+3. On edge01, create a new firewall rule allowing zeek to reach the internet on DMZ-to-WAN and another rule with the DMZ network as destination address, port 123, and protocol udp to allow NTP to the DMZ.
+
+4. Install ntp with `apt install ntp` and test it with `ntpq -p` to ensure it is working.
+
+5. Use the following block to install zeek:
+
+```
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_22.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_22.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+sudo apt update
+sudo apt install zeek-6.0
+```
+
 
 ## Commands
 
