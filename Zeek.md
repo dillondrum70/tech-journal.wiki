@@ -25,7 +25,36 @@ sudo apt update
 sudo apt install zeek-6.0
 ```
 
+Make sure to use LocalOnly configuration on the Postfix screen and restart services when asked.
 
+6. Rename the original config file with `mv /opt/zeek/etc/node.cfg /opt/zeek/etc/node.orig` to save it as a backup.
+
+7. Create a new config file at `/opt/zeek/etc/node.cfg` and place the following as the configuration:
+
+```
+#SEC350
+[logger]
+type=logger
+host=zeek-dillon
+#
+[manager]
+type=manager
+host=zeek-dillon
+#
+[proxy-1]
+type=proxy
+host=zeek-dillon
+#
+[worker-1]
+type=worker
+host=zeek-dillon
+interface=ens160
+#
+[worker-2]
+type=worker
+host=zeek-dillon
+interface=ens192
+```
 ## Commands
 
 
